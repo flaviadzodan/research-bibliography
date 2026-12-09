@@ -1035,6 +1035,29 @@
     "note": "Bibliographic metadata verified in the archival inventory; direct original location not independently verified here. Zenodo preservation DOI (separate edition or collection): 10.5281/zenodo.22977195."
   },
   {
+    "id": "programme-236113989",
+    "type": "speech",
+    "title": "Tourist Attractions, Displacements and Feminist Resistance",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2016,
+          9,
+          17
+        ]
+      ]
+    },
+    "container-title": "Sexing the City, Leiden",
+    "URL": "https://www.hera-single.de/wordpress/wp-content/uploads/Sexing_city_Final-Programme_Public-1.pdf#page=8",
+    "note": "Flavia Dzodan (Opening speaker). Opening presentation in the public programme. Dzodan published the text on 19 September. Date refers to public presentation."
+  },
+  {
     "id": "item-22977195-4",
     "type": "post-weblog",
     "title": "Tourist Attractions, Displacements and Feminist Resistance",
@@ -1201,6 +1224,30 @@
     "note": "Bibliographic metadata verified in the archival inventory; direct original location not independently verified here. Zenodo preservation DOI (separate edition or collection): 10.5281/zenodo.22977432."
   },
   {
+    "id": "programme-236113982",
+    "type": "interview",
+    "title": "Dipsaus #09 — Flavia Dzodan’s feminism will be intersectional or it is bullshit!",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          3,
+          8
+        ]
+      ]
+    },
+    "container-title": "Dipsaus",
+    "URL": "https://art19.com/shows/dipsaus/episodes/97f517ca-c30f-4ff6-9a2f-43fe3af608fd",
+    "note": "Flavia Dzodan (Interviewee). Dipsaus interviewed Dzodan about the origins of her 2011 essay and her political work."
+  },
+  {
     "id": "work-033",
     "type": "article-newspaper",
     "title": "In the ‘tolerant’ Netherlands, solidarity is for white women",
@@ -1223,6 +1270,52 @@
     "container-title": "The Washington Post",
     "URL": "https://www.washingtonpost.com/news/global-opinions/wp/2017/05/14/in-the-tolerant-netherlands-solidarity-is-for-white-women/",
     "note": "Zenodo preservation DOI (separate edition or collection): 10.5281/zenodo.21282922."
+  },
+  {
+    "id": "programme-236113983",
+    "type": "speech",
+    "title": "Our Collective Unconscious of Violence: On Networks and Discipline",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          5,
+          24
+        ]
+      ]
+    },
+    "container-title": "Public Lives/Private Platform, University of Amsterdam / NICA",
+    "URL": "https://politicsoftwitter.wordpress.com/schedule/",
+    "note": "Flavia Dzodan (Invited speaker). Dzodan published her text the following day with an audio embed for the session and Q&A. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236113985",
+    "type": "speech",
+    "title": "Lecture at Progress Bar S02E08",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2017,
+          5,
+          27
+        ]
+      ]
+    },
+    "container-title": "Sonic Acts / Progress Bar, Paradiso Noord at Tolhuistuin, Amsterdam",
+    "URL": "https://archive.sonicacts.com/portal/news/progress-bar-on-27-may.html",
+    "note": "Flavia Dzodan (Invited lecturer). The Possibilities of Radical Consent is the edited transcript, published in October 2017. Date refers to public presentation."
   },
   {
     "id": "orcid-a09",
@@ -1335,28 +1428,6 @@
     "note": "Hereafter book chapter. Pagination differs across witnesses and is omitted pending edition verification. The separately presented and recorded lecture is not used as the publication date. Container ISBN: 978-90-823216-5-4."
   },
   {
-    "id": "work-029",
-    "type": "speech",
-    "title": "Design for Decolonial Futures: How 17th-century Taxonomies Continue Shaping Our Technologies",
-    "author": [
-      {
-        "given": "Flavia",
-        "family": "Dzodan"
-      }
-    ],
-    "language": "en",
-    "issued": {
-      "date-parts": [
-        [
-          2019
-        ]
-      ]
-    },
-    "container-title": "Papanek Symposium, Porto",
-    "URL": "https://papanek.org/symposium/real-world/",
-    "note": "Date refers to public presentation."
-  },
-  {
     "id": "orcid-a08",
     "type": "article-magazine",
     "title": "Gidsland",
@@ -1379,6 +1450,99 @@
     "container-title": "Popula",
     "URL": "https://popula.com/2019/02/17/gidsland/",
     "note": "Zenodo preservation DOI (separate edition or collection): 10.5281/zenodo.21282922."
+  },
+  {
+    "id": "programme-236113990",
+    "type": "speech",
+    "title": "The Coloniality of the Algorithm",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          2,
+          23
+        ]
+      ]
+    },
+    "container-title": "Sonic Acts Festival HEREAFTER, De Brakke Grond, Amsterdam",
+    "URL": "https://2019.sonicacts.com/programme/algorithmic-oppression.html",
+    "note": "Flavia Dzodan (Lecturer). Dzodan began developing this research in 2018 and presented it at Sonic Acts in February 2019. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236113994",
+    "type": "interview",
+    "title": "Dipsaus #41 — An exclusive interview with Mona Eltahawy & #BoycottDeBalie",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          4,
+          26
+        ]
+      ]
+    },
+    "container-title": "Dipsaus",
+    "URL": "https://art19.com/shows/dipsaus/episodes/5c118e7a-9cd1-48c9-a647-b83951357a7e",
+    "note": "Flavia Dzodan (Credited episode participant). The episode credits Dzodan as a participant and identifies Mona Eltahawy as the featured interviewee."
+  },
+  {
+    "id": "work-029",
+    "type": "speech",
+    "title": "Design for Decolonial Futures: How 17th-century Taxonomies Continue Shaping Our Technologies",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2019,
+          9,
+          26
+        ]
+      ]
+    },
+    "container-title": "Papanek Symposium, Porto",
+    "URL": "https://papanek.org/symposium/real-world/",
+    "note": "Date refers to public presentation."
+  },
+  {
+    "id": "programme-236112090",
+    "type": "broadcast",
+    "title": "Home Office Story by Flavia Dzodan",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2020
+        ]
+      ]
+    },
+    "container-title": "sonsbeek20→24 online prelude",
+    "URL": "https://web.archive.org/web/20230927092611/https://www.sonsbeek20-24.org/en/editorial-room/issue-one/coming-soon-home-office-story-flavia-dzodan/",
+    "note": "Flavia Dzodan (Artist and voice). Dzodan made and voiced the first contribution to the Home Office Stories series for the sonsbeek20→24 prelude."
   },
   {
     "id": "temperature-20200604",
@@ -1405,6 +1569,336 @@
     "note": "Video contribution to an online programme organised by System of Systems. Dzodan published her account of the presentation on 15 August 2021. The Zenodo collection preserves documentation. Date refers to public presentation. Zenodo preservation DOI (separate edition or collection): 10.5281/zenodo.21266054."
   },
   {
+    "id": "programme-236113984",
+    "type": "speech",
+    "title": "A Conversation on ~ the Power of Doing Nothing",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          6,
+          5
+        ]
+      ]
+    },
+    "container-title": "Framer Framed / Ja Ja Ja Nee Nee Nee",
+    "URL": "https://framerframed.nl/projecten/a-conversation-on-the-power-of-doing-nothing/",
+    "note": "Flavia Dzodan (Discussion participant). A discussion with Quinsy Gario and Joy Mariama Smith. The audio documents the same event. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236113988",
+    "type": "speech",
+    "title": "Invited responses at Aeroponic Acts 2020: Bend It!",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          8
+        ]
+      ]
+    },
+    "container-title": "Dutch Art Institute",
+    "URL": "https://dutchartinstitute.eu/page/15268/2020-aeroponic-acts-~-bend-it",
+    "note": "Flavia Dzodan (Invited respondent). Invited responses to graduate presentations during the 25–27 August programme. DAI published accounts of the discussion. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236113981",
+    "type": "speech",
+    "title": "Introduction: Research Sandberg",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          9
+        ]
+      ]
+    },
+    "container-title": "Research Fellowships Symposium, Rietveld Sandberg Research",
+    "URL": "https://www.youtube.com/watch?v=wIp8K5z-uPo&t=13752s",
+    "note": "Flavia Dzodan (Introductory speaker). Dzodan introduces Research Sandberg at 3:49:12 in the full symposium recording. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236114002",
+    "type": "speech",
+    "title": "Art talk for Enter the Ghost: Haunted Media Ecologies",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          31
+        ]
+      ]
+    },
+    "container-title": "Nieuw Dakota / Bradwolff Projects",
+    "URL": "https://bradwolffprojects.nl/paula-enter-the-ghost/",
+    "note": "Flavia Dzodan (Discussant). Paula Albuquerque in conversation with Dzodan and Tania Camara about the exhibition. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236113986",
+    "type": "speech",
+    "title": "The Coloniality of the Algorithm // Flavia Dzodan & Wayne Modest (take-over!)",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "language": "en",
+    "issued": {
+      "date-parts": [
+        [
+          2020,
+          11,
+          19
+        ]
+      ]
+    },
+    "container-title": "Project Wiaspora #16, InScience Filmfestival, Nijmegen",
+    "URL": "https://open.spotify.com/episode/1PT1g6pfJycpk0YrvVKXZs",
+    "note": "Flavia Dzodan (Conversation participant). Recorded conversation with Wayne Modest for Project Wiaspora at InScience Filmfestival."
+  },
+  {
+    "id": "programme-236114003",
+    "type": "speech",
+    "title": "(have you ever seen an ugly) Kaleidoscope? 1: Ouverture of Something that Never Ended",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      },
+      {
+        "literal": "Metahaven"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          3,
+          17
+        ]
+      ]
+    },
+    "container-title": "Sandberg Instituut / Rietveld Sandberg Research",
+    "URL": "https://www.youtube.com/watch?v=jwCZCx5fPP4",
+    "note": "Flavia Dzodan (Co-convenor and co-presenter). First lecture in the series developed with Metahaven. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236114005",
+    "type": "speech",
+    "title": "(have you ever seen an ugly) Kaleidoscope? 2: Politics of Fake and Fiction",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      },
+      {
+        "literal": "Metahaven"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          4,
+          7
+        ]
+      ]
+    },
+    "container-title": "Sandberg Instituut / Rietveld Sandberg Research",
+    "URL": "https://www.youtube.com/watch?v=l22-Z6p6IIc",
+    "note": "Flavia Dzodan (Co-convenor and co-presenter). Second lecture in the series developed with Metahaven. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236114001",
+    "type": "speech",
+    "title": "AI & Conflicts — Artificial Truth",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          5,
+          7
+        ]
+      ]
+    },
+    "container-title": "Re:Humanism / MAXXI, Rome",
+    "URL": "https://ai-conflicts.com/audio-video/a",
+    "note": "Flavia Dzodan (Panellist). Panel with Federico Campagna and Metahaven, moderated by German Duarte. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236113993",
+    "type": "interview",
+    "title": "10 jaar Zwarte Piet is Racisme",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          11,
+          10
+        ]
+      ]
+    },
+    "container-title": "TivoliVredenburg / Dipsaus and Quinsy Gario",
+    "URL": "https://www.tivolivredenburg.nl/agenda/10-jaar-zwarte-piet-is-racisme-10-11-2021/",
+    "note": "Flavia Dzodan (Interview guest). Dzodan appeared as a guest in the interview marathon. Dipsaus later released audio of the event as episode 69. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236113995",
+    "type": "speech",
+    "title": "The Human Ratings System",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2021,
+          12,
+          1
+        ]
+      ]
+    },
+    "container-title": "Sandberg Instituut / Rietveld Sandberg Research",
+    "URL": "https://research.rietveldsandberg.nl/en/events/the%2Bhuman%2Bratings%2Bsystem/",
+    "note": "Flavia Dzodan (Programme organiser, host and opening speaker). Dzodan programmed the roundtable, hosted the discussion and delivered the opening address. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236114004",
+    "type": "speech",
+    "title": "The Coloniality of the Algorithm",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          2,
+          21
+        ]
+      ]
+    },
+    "container-title": "MACBA, Convent Auditorium, Barcelona",
+    "URL": "https://www.macba.cat/en/activities/the-coloniality-of-the-algorithm/",
+    "note": "Flavia Dzodan (Invited lecturer). Public lecture in the Convent Auditorium. MACBA also published a separate radio interview and companion release. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236114006",
+    "type": "speech",
+    "title": "Deterritorializing Intelligence",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          3,
+          3
+        ]
+      ]
+    },
+    "container-title": "Rietveld Sandberg Research",
+    "URL": "https://research.rietveldsandberg.nl/en/events/deterritorializing%2Bintelligence/",
+    "note": "Flavia Dzodan (Panellist). Dzodan joined the panel and Q&A. Femke Herregraven hosted and Rodrigo Ochigame delivered the keynote. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236110722",
+    "type": "interview",
+    "title": "Son[i]a #352: Flavia Dzodan",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "language": "es",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          5,
+          13
+        ]
+      ]
+    },
+    "container-title": "Radio Web MACBA",
+    "URL": "https://rwm.macba.cat/es/podcasts/sonia-352-flavia-dzodan-2/",
+    "note": "Flavia Dzodan (Interviewee). Main Spanish-language interview. MACBA published additional material from the same conversation in June."
+  },
+  {
+    "id": "programme-236111078",
+    "type": "interview",
+    "title": "Son[i]a #352. Flavia Dzodan. Escenas eliminadas",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "language": "es",
+    "issued": {
+      "date-parts": [
+        [
+          2022,
+          6,
+          22
+        ]
+      ]
+    },
+    "container-title": "Radio Web MACBA",
+    "URL": "https://rwm.macba.cat/es/podcasts/sonia-352-flavia-dzodan-escenas-eliminadas/",
+    "note": "Flavia Dzodan (Interviewee). Additional material from the conversation released on 13 May 2022."
+  },
+  {
     "id": "orcid-a03",
     "type": "pamphlet",
     "title": "Haptic Mournings: Mourning the Never-Made",
@@ -1427,6 +1921,29 @@
     "URL": "https://theresearchpapers.org/haptic_mournings.html",
     "publisher": "Flavia Dzodan",
     "note": "Flavia Dzodan self-published the English micropublication before founding Transversal Media. She presented it at the Algorithmic Cultures symposium on 6 December 2023. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236113991",
+    "type": "speech",
+    "title": "Symposium and Round Table Discussion on Algorithmic Cultures",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2023,
+          12,
+          6
+        ]
+      ]
+    },
+    "container-title": "Gerrit Rietveld Academie / Sandberg Instituut",
+    "URL": "https://research.rietveldsandberg.nl/en/events/symposium%2Band%2Bround%2Btable%2Bdiscussion%2Bon%2Balgorithmic%2Bcultures%2B/",
+    "note": "Flavia Dzodan (Programme lead and roundtable participant). The programme included a roundtable and the launch of Haptic Mournings. Date refers to public presentation."
   },
   {
     "id": "amorino-print",
@@ -1775,6 +2292,29 @@
     "note": "The 2025 installation and later performances are distinct from the 2025 catalogue contribution. Date refers to public presentation."
   },
   {
+    "id": "programme-236113992",
+    "type": "speech",
+    "title": "Amorino Latente / Latent Cupid: The Impossibilities of Algorithmic Translation",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          1,
+          31
+        ]
+      ]
+    },
+    "container-title": "KU Leuven / PALETTES, Unbound Dialogue symposium, Lovenjoel",
+    "URL": "https://set.kuleuven.be/over-ons/groepsdiensten-en-faciliteiten/transfarm/news/research-exhibition-and-symposium-unbound-dialogue",
+    "note": "Flavia Dzodan (Invited lecturer). Invited lecture at the Unbound Dialogue symposium in Lovenjoel. Date refers to public presentation."
+  },
+  {
     "id": "dispatch-000",
     "type": "post-weblog",
     "title": "dispatch 000 – and the sound of staying",
@@ -1823,6 +2363,29 @@
     "note": "Zenodo preservation DOI (separate edition or collection): 10.5281/zenodo.22978332."
   },
   {
+    "id": "programme-236114008",
+    "type": "speech",
+    "title": "AI & Human Creativity?",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          12
+        ]
+      ]
+    },
+    "container-title": "Pakhuis de Zwijger / CoECI",
+    "URL": "https://dezwijger.nl/programma/ai-human-creativity",
+    "note": "Flavia Dzodan (Panellist). Public panel organised by Pakhuis de Zwijger and CoECI. Date refers to public presentation."
+  },
+  {
     "id": "dispatch-002",
     "type": "post-weblog",
     "title": "dispatch 002: Personal Computer 1",
@@ -1845,6 +2408,52 @@
     "container-title": "This Haunted Inbox Where I Archive",
     "URL": "https://buttondown.com/dzodan/archive/dispatch-002-personal-computer-1/",
     "note": "Zenodo preservation DOI (separate edition or collection): 10.5281/zenodo.22978332."
+  },
+  {
+    "id": "programme-236114010",
+    "type": "interview",
+    "title": "Unicorns, Forgetting, and Algorithmic Histories — Restless Grounds, episode 1",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          14
+        ]
+      ]
+    },
+    "container-title": "ARIAS / Slow AI",
+    "URL": "https://www.arias.amsterdam/projects/restless-grounds-podcast-episode-1",
+    "note": "Flavia Dzodan (Podcast guest). Mariana Fernández Mora hosted the conversation with Dzodan, Zachary Formwalt and Carlo De Gaetano."
+  },
+  {
+    "id": "programme-236114009",
+    "type": "speech",
+    "title": "Slow AI Symposium: Practices of Thinking, Sensing, and Refusing",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          5,
+          15
+        ]
+      ]
+    },
+    "container-title": "ARIAS / AUAS and Algorithmic Cultures, Framer Framed",
+    "URL": "https://www.arias.amsterdam/projects/slow-ai-symposium-practices-of-thinking-sensing-and-refusing",
+    "note": "Flavia Dzodan (Discussion participant). ARIAS credits Dzodan among the contributors to the symposium conversations. Date refers to public presentation."
   },
   {
     "id": "dispatch-003",
@@ -1893,6 +2502,29 @@
     "container-title": "This Haunted Inbox Where I Archive",
     "URL": "https://buttondown.com/dzodan/archive/dispatch-004-affective-logistics-on-the/",
     "note": "Zenodo preservation DOI (separate edition or collection): 10.5281/zenodo.22978332."
+  },
+  {
+    "id": "programme-236114007",
+    "type": "speech",
+    "title": "Creating Responsible AI Tools with Artists",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          6,
+          13
+        ]
+      ]
+    },
+    "container-title": "PublicSpaces conference, Pakhuis de Zwijger, Amsterdam",
+    "URL": "https://proxy.publicspaces.net/en/session/creating-responsible-ai-tools-with-artists",
+    "note": "Flavia Dzodan (Panellist). PublicSpaces released the session recording on 18 June. Date refers to public presentation."
   },
   {
     "id": "dispatch-005",
@@ -1965,6 +2597,29 @@
     "container-title": "This Haunted Inbox Where I Archive",
     "URL": "https://buttondown.com/dzodan/archive/dispatch-007-ai-washing-eugenics-at-ars/",
     "note": "Zenodo preservation DOI (separate edition or collection): 10.5281/zenodo.22978332."
+  },
+  {
+    "id": "programme-236114000",
+    "type": "interview",
+    "title": "Technologies of Care and Resistance — Restless Grounds",
+    "contributor": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          4
+        ]
+      ]
+    },
+    "container-title": "ARIAS / Slow AI",
+    "URL": "https://podcasts.apple.com/us/podcast/technologies-of-care-and-resistance/id1814463234?i=1000735274126",
+    "note": "Flavia Dzodan (Podcast guest). Mariana Fernández Mora hosted this conversation with Dzodan, Sabine Niederer and Janine Armin."
   },
   {
     "id": "dispatch-008",
@@ -2062,6 +2717,29 @@
     "container-title": "Sonic Acts Biennial, Stedelijk Museum Amsterdam",
     "URL": "https://2026.sonicacts.com/biennial/biennial-2026/programme/symposium-block-1/",
     "note": "Lecture and Q&A moderated by Hugo Esquinca. Paradiso and Sonic Acts realised the lecture through New Perspectives for Action, a Re-Imagine Europe project co-funded by the European Union. Date refers to public presentation."
+  },
+  {
+    "id": "programme-236113996",
+    "type": "graphic",
+    "title": "Transatlantic Drift",
+    "author": [
+      {
+        "given": "Flavia",
+        "family": "Dzodan"
+      }
+    ],
+    "issued": {
+      "date-parts": [
+        [
+          2026,
+          3,
+          19
+        ]
+      ]
+    },
+    "container-title": "Sonic Acts Biennial, murmur, Amsterdam",
+    "URL": "https://2026.sonicacts.com/biennial/biennial-2026/programme/heart-rests-twice-concert-4/",
+    "note": "Flavia Dzodan (Artist and performer). Live listening performance during Heart Rests Twice Concert 4, using live weather data and code. Date refers to public presentation."
   },
   {
     "id": "dispatch-009",
@@ -2419,7 +3097,7 @@
     },
     "container-title": "V2_ Lab for the Unstable Media, Rotterdam",
     "URL": "https://plaarts.app/en/exhibitions/tryday-flavia-dzodan-v2-lab-for-the-unstable-media-rotterdam",
-    "note": "Audiovisual performance in V2_’s Tryday programme. Date refers to public presentation."
+    "note": "Dzodan developed this live audiovisual performance from work she installed in The Illusion of Thinking in December 2025. Date refers to public presentation."
   },
   {
     "id": "cd-20261126",
@@ -2442,7 +3120,7 @@
       ]
     },
     "container-title": "Arts Santa Mònica",
-    "URL": "https://www.santamonica.cat/en/participa-i-experimenta/creacio-i-experimentacio/crear-situacions/situacio-11--brain-rot-militar",
-    "note": "Public presentation of the research and performance project. No private performance scripts or media included. Date refers to public presentation."
+    "URL": "https://www.santamonica.cat/es/exposicions-i-activitats/exposicions/2026/boom-crash-candy-crush/activitats/conferencia-amb-flavia-dzodan",
+    "note": "Lecture-performance in the Santa Mònica programme (crear) Situaciones #11, Barcelona. Date refers to public presentation."
   }
 ]

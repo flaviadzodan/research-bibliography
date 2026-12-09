@@ -964,6 +964,21 @@
       ]
     },
     {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:f80a736e-d9b1-53ec-966e-130ebd494387",
+      "name": "Tourist Attractions, Displacements and Feminist Resistance",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Feminism and networked counterpublics",
+        "Borders and colonial administration"
+      ],
+      "description": "Flavia Dzodan (Opening speaker). Opening presentation in the public programme. Dzodan published the text on 19 September. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113989",
+      "url": "https://www.hera-single.de/wordpress/wp-content/uploads/Sexing_city_Final-Programme_Public-1.pdf#page=8"
+    },
+    {
       "@type": "BlogPosting",
       "@id": "urn:uuid:71cccd39-07fb-592a-99e6-4536251c379b",
       "name": "Tourist Attractions, Displacements and Feminist Resistance",
@@ -1130,6 +1145,22 @@
       ]
     },
     {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:bd93f09b-beda-5ed2-9d87-cc7643508241",
+      "name": "Dipsaus #09 — Flavia Dzodan’s feminism will be intersectional or it is bullshit!",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "description": "Flavia Dzodan (Interviewee). Dipsaus interviewed Dzodan about the origins of her 2011 essay and her political work.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113982",
+      "datePublished": "2017-03-08",
+      "url": "https://art19.com/shows/dipsaus/episodes/97f517ca-c30f-4ff6-9a2f-43fe3af608fd"
+    },
+    {
       "@type": "NewsArticle",
       "@id": "urn:uuid:643e6cd8-2620-51e2-9081-93a725050a7e",
       "name": "In the ‘tolerant’ Netherlands, solidarity is for white women",
@@ -1152,6 +1183,35 @@
         }
       ],
       "url": "https://www.washingtonpost.com/news/global-opinions/wp/2017/05/14/in-the-tolerant-netherlands-solidarity-is-for-white-women/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:dfba912c-31d0-5aff-9639-8037895d000b",
+      "name": "Our Collective Unconscious of Violence: On Networks and Discipline",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Feminism and networked counterpublics",
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Invited speaker). Dzodan published her text the following day with an audio embed for the session and Q&A. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113983",
+      "url": "https://politicsoftwitter.wordpress.com/schedule/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:10b0a3f3-3d81-5cae-8c90-8c5267f1abef",
+      "name": "Lecture at Progress Bar S02E08",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "description": "Flavia Dzodan (Invited lecturer). The Possibilities of Radical Consent is the edited transcript, published in October 2017. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113985",
+      "url": "https://archive.sonicacts.com/portal/news/progress-bar-on-27-may.html"
     },
     {
       "@type": "Article",
@@ -1242,19 +1302,6 @@
       "url": "https://sonicacts.com/archive/book--hereafter--sonic-acts-2019"
     },
     {
-      "@type": "CreativeWork",
-      "@id": "urn:uuid:eb49018e-62e7-57e9-8d8d-c09425c9cf8b",
-      "name": "Design for Decolonial Futures: How 17th-century Taxonomies Continue Shaping Our Technologies",
-      "author": {
-        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
-      },
-      "inLanguage": "en",
-      "keywords": [
-        "Algorithms and classification"
-      ],
-      "url": "https://papanek.org/symposium/real-world/"
-    },
-    {
       "@type": "Article",
       "@id": "urn:uuid:8ef60439-4950-5a29-b63a-58b71cfe1f11",
       "name": "Gidsland",
@@ -1279,6 +1326,68 @@
       "url": "https://popula.com/2019/02/17/gidsland/"
     },
     {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:fdcf9923-5d48-5234-b8a1-8b8f89b1967d",
+      "name": "The Coloniality of the Algorithm",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification",
+        "Borders and colonial administration"
+      ],
+      "description": "Flavia Dzodan (Lecturer). Dzodan began developing this research in 2018 and presented it at Sonic Acts in February 2019. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113990",
+      "url": "https://2019.sonicacts.com/programme/algorithmic-oppression.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:49dfd4b7-1b64-5d05-90cf-e8ee8e36cf4d",
+      "name": "Dipsaus #41 — An exclusive interview with Mona Eltahawy & #BoycottDeBalie",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "description": "Flavia Dzodan (Credited episode participant). The episode credits Dzodan as a participant and identifies Mona Eltahawy as the featured interviewee.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113994",
+      "datePublished": "2019-04-26",
+      "url": "https://art19.com/shows/dipsaus/episodes/5c118e7a-9cd1-48c9-a647-b83951357a7e"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:eb49018e-62e7-57e9-8d8d-c09425c9cf8b",
+      "name": "Design for Decolonial Futures: How 17th-century Taxonomies Continue Shaping Our Technologies",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113997",
+      "url": "https://papanek.org/symposium/real-world/"
+    },
+    {
+      "@type": "AudioObject",
+      "@id": "urn:uuid:7e704510-f155-5892-bf35-d930c7b350df",
+      "name": "Home Office Story by Flavia Dzodan",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration",
+        "Feminism and networked counterpublics"
+      ],
+      "description": "Flavia Dzodan (Artist and voice). Dzodan made and voiced the first contribution to the Home Office Stories series for the sonsbeek20→24 prelude.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236112090",
+      "datePublished": "2020",
+      "url": "https://web.archive.org/web/20230927092611/https://www.sonsbeek20-24.org/en/editorial-room/issue-one/coming-soon-home-office-story-flavia-dzodan/"
+    },
+    {
       "@type": "VideoObject",
       "@id": "urn:uuid:07c616a0-f27b-5ff6-ac12-49ca75b92b82",
       "name": "The Temperature at the Border",
@@ -1290,6 +1399,7 @@
         "Borders and colonial administration",
         "Algorithms and classification"
       ],
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113987",
       "subjectOf": [
         {
           "@type": "CreativeWork",
@@ -1297,6 +1407,225 @@
         }
       ],
       "url": "https://theresearchpapers.org/archive/the-temperature-at-the-border-system-of-systems/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:2d69c844-7b98-5cb3-87a8-4d17070b0890",
+      "name": "A Conversation on ~ the Power of Doing Nothing",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "description": "Flavia Dzodan (Discussion participant). A discussion with Quinsy Gario and Joy Mariama Smith. The audio documents the same event. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113984",
+      "url": "https://framerframed.nl/projecten/a-conversation-on-the-power-of-doing-nothing/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:436d9cff-e106-5dc4-88f7-0a1927a02b23",
+      "name": "Invited responses at Aeroponic Acts 2020: Bend It!",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Invited respondent). Invited responses to graduate presentations during the 25–27 August programme. DAI published accounts of the discussion. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113988",
+      "url": "https://dutchartinstitute.eu/page/15268/2020-aeroponic-acts-~-bend-it"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:264a1c42-4a34-5b11-82f2-b7f86a2e4318",
+      "name": "Introduction: Research Sandberg",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Archives, circulation and publication"
+      ],
+      "description": "Flavia Dzodan (Introductory speaker). Dzodan introduces Research Sandberg at 3:49:12 in the full symposium recording. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113981",
+      "url": "https://www.youtube.com/watch?v=wIp8K5z-uPo&t=13752s"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:02847dff-326e-5bb8-a738-c9186c7cf0d8",
+      "name": "Art talk for Enter the Ghost: Haunted Media Ecologies",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Affect, latency and haunting",
+        "Archives, circulation and publication"
+      ],
+      "description": "Flavia Dzodan (Discussant). Paula Albuquerque in conversation with Dzodan and Tania Camara about the exhibition. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114002",
+      "url": "https://bradwolffprojects.nl/paula-enter-the-ghost/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:50b1d825-6c8a-51fd-aa4e-d392773cdd13",
+      "name": "The Coloniality of the Algorithm // Flavia Dzodan & Wayne Modest (take-over!)",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification",
+        "Borders and colonial administration"
+      ],
+      "description": "Flavia Dzodan (Conversation participant). Recorded conversation with Wayne Modest for Project Wiaspora at InScience Filmfestival.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113986",
+      "datePublished": "2020-11-19",
+      "url": "https://open.spotify.com/episode/1PT1g6pfJycpk0YrvVKXZs"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:6c44f8f4-ed0d-5a36-9b39-57135ef25f63",
+      "name": "(have you ever seen an ugly) Kaleidoscope? 1: Ouverture of Something that Never Ended",
+      "author": [
+        {
+          "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+        },
+        {
+          "@type": "Organization",
+          "name": "Metahaven"
+        }
+      ],
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Co-convenor and co-presenter). First lecture in the series developed with Metahaven. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114003",
+      "url": "https://www.youtube.com/watch?v=jwCZCx5fPP4"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:7aaa0fe2-a50a-570c-8d5c-39e23ee7672f",
+      "name": "(have you ever seen an ugly) Kaleidoscope? 2: Politics of Fake and Fiction",
+      "author": [
+        {
+          "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+        },
+        {
+          "@type": "Organization",
+          "name": "Metahaven"
+        }
+      ],
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Co-convenor and co-presenter). Second lecture in the series developed with Metahaven. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114005",
+      "url": "https://www.youtube.com/watch?v=l22-Z6p6IIc"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:0414df32-c6db-5c2f-b5af-da8fba5b6c4f",
+      "name": "AI & Conflicts — Artificial Truth",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Panellist). Panel with Federico Campagna and Metahaven, moderated by German Duarte. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114001",
+      "url": "https://ai-conflicts.com/audio-video/a"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:c33df41b-7857-50fd-9456-a6a6d33c2971",
+      "name": "10 jaar Zwarte Piet is Racisme",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "description": "Flavia Dzodan (Interview guest). Dzodan appeared as a guest in the interview marathon. Dipsaus later released audio of the event as episode 69. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113993",
+      "url": "https://www.tivolivredenburg.nl/agenda/10-jaar-zwarte-piet-is-racisme-10-11-2021/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:2f0a3b2e-49fc-54ee-be1b-72c22a31140a",
+      "name": "The Human Ratings System",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Programme organiser, host and opening speaker). Dzodan programmed the roundtable, hosted the discussion and delivered the opening address. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113995",
+      "url": "https://research.rietveldsandberg.nl/en/events/the%2Bhuman%2Bratings%2Bsystem/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:8160e9b9-56ab-5322-a486-e99952b5c639",
+      "name": "The Coloniality of the Algorithm",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification",
+        "Borders and colonial administration"
+      ],
+      "description": "Flavia Dzodan (Invited lecturer). Public lecture in the Convent Auditorium. MACBA also published a separate radio interview and companion release. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114004",
+      "url": "https://www.macba.cat/en/activities/the-coloniality-of-the-algorithm/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:a47531f0-e20e-5929-bc4d-c6472ce451d0",
+      "name": "Deterritorializing Intelligence",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Panellist). Dzodan joined the panel and Q&A. Femke Herregraven hosted and Rodrigo Ochigame delivered the keynote. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114006",
+      "url": "https://research.rietveldsandberg.nl/en/events/deterritorializing%2Bintelligence/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:7f7ebd3d-fab4-5180-aedf-b2f427f5e41a",
+      "name": "Son[i]a #352: Flavia Dzodan",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "es",
+      "keywords": [
+        "Algorithms and classification",
+        "Borders and colonial administration"
+      ],
+      "description": "Flavia Dzodan (Interviewee). Main Spanish-language interview. MACBA published additional material from the same conversation in June.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236110722",
+      "datePublished": "2022-05-13",
+      "url": "https://rwm.macba.cat/es/podcasts/sonia-352-flavia-dzodan-2/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:134185b9-8b60-56ec-b9b7-0fc1ca0b2fcf",
+      "name": "Son[i]a #352. Flavia Dzodan. Escenas eliminadas",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "es",
+      "keywords": [
+        "Algorithms and classification",
+        "Borders and colonial administration"
+      ],
+      "description": "Flavia Dzodan (Interviewee). Additional material from the conversation released on 13 May 2022.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236111078",
+      "datePublished": "2022-06-22",
+      "url": "https://rwm.macba.cat/es/podcasts/sonia-352-flavia-dzodan-escenas-eliminadas/"
     },
     {
       "@type": "CreativeWork",
@@ -1314,6 +1643,20 @@
         "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
       },
       "url": "https://theresearchpapers.org/haptic_mournings.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:c2a13c24-f658-5106-83c4-20448d931f3a",
+      "name": "Symposium and Round Table Discussion on Algorithmic Cultures",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Programme lead and roundtable participant). The programme included a roundtable and the launch of Haptic Mournings. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113991",
+      "url": "https://research.rietveldsandberg.nl/en/events/symposium%2Band%2Bround%2Btable%2Bdiscussion%2Bon%2Balgorithmic%2Bcultures%2B/"
     },
     {
       "@type": "CreativeWork",
@@ -1347,6 +1690,7 @@
       "keywords": [
         "Affect, latency and haunting"
       ],
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113998",
       "url": "https://research.rietveldsandberg.nl/en/events/inaugural%2Blecture%2Bflavia%2Bdzodan%2Bamorino%2Blatente%2Blatent%2Bcupid/"
     },
     {
@@ -1556,6 +1900,21 @@
       "url": "https://v2.nl/people/flavia-dzodan/"
     },
     {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:ab033798-1866-5f70-ae72-8e1675d19b77",
+      "name": "Amorino Latente / Latent Cupid: The Impossibilities of Algorithmic Translation",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Affect, latency and haunting",
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Invited lecturer). Invited lecture at the Unbound Dialogue symposium in Lovenjoel. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113992",
+      "url": "https://set.kuleuven.be/over-ons/groepsdiensten-en-faciliteiten/transfarm/news/research-exhibition-and-symposium-unbound-dialogue"
+    },
+    {
       "@type": "BlogPosting",
       "@id": "urn:uuid:01382ac3-49e7-56c1-b28d-2059273b77df",
       "name": "dispatch 000 – and the sound of staying",
@@ -1604,6 +1963,20 @@
       "url": "https://buttondown.com/dzodan/archive/dispatch-001-errant-but-felt/"
     },
     {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:9e21c7a7-f6bc-58f8-b662-a4b18c78cdb9",
+      "name": "AI & Human Creativity?",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Panellist). Public panel organised by Pakhuis de Zwijger and CoECI. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114008",
+      "url": "https://dezwijger.nl/programma/ai-human-creativity"
+    },
+    {
       "@type": "BlogPosting",
       "@id": "urn:uuid:1fbdd4d1-fcc0-580c-8646-7cc4b775aa97",
       "name": "dispatch 002: Personal Computer 1",
@@ -1626,6 +1999,36 @@
         }
       ],
       "url": "https://buttondown.com/dzodan/archive/dispatch-002-personal-computer-1/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:4b14df90-2a57-57fc-8d2e-bdeb64de408e",
+      "name": "Unicorns, Forgetting, and Algorithmic Histories — Restless Grounds, episode 1",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification",
+        "Archives, circulation and publication"
+      ],
+      "description": "Flavia Dzodan (Podcast guest). Mariana Fernández Mora hosted the conversation with Dzodan, Zachary Formwalt and Carlo De Gaetano.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114010",
+      "datePublished": "2025-05-14",
+      "url": "https://www.arias.amsterdam/projects/restless-grounds-podcast-episode-1"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:47090d9c-9092-5dfb-a473-a52ece3cb3f9",
+      "name": "Slow AI Symposium: Practices of Thinking, Sensing, and Refusing",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Discussion participant). ARIAS credits Dzodan among the contributors to the symposium conversations. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114009",
+      "url": "https://www.arias.amsterdam/projects/slow-ai-symposium-practices-of-thinking-sensing-and-refusing"
     },
     {
       "@type": "BlogPosting",
@@ -1674,6 +2077,20 @@
         }
       ],
       "url": "https://buttondown.com/dzodan/archive/dispatch-004-affective-logistics-on-the/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:b2f6a39b-b5c8-5946-be3f-4889a36d4525",
+      "name": "Creating Responsible AI Tools with Artists",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Panellist). PublicSpaces released the session recording on 18 June. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114007",
+      "url": "https://proxy.publicspaces.net/en/session/creating-responsible-ai-tools-with-artists"
     },
     {
       "@type": "BlogPosting",
@@ -1746,6 +2163,21 @@
         }
       ],
       "url": "https://buttondown.com/dzodan/archive/dispatch-007-ai-washing-eugenics-at-ars/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:37a78a56-0501-5609-b258-6c668050141f",
+      "name": "Technologies of Care and Resistance — Restless Grounds",
+      "contributor": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "description": "Flavia Dzodan (Podcast guest). Mariana Fernández Mora hosted this conversation with Dzodan, Sabine Niederer and Janine Armin.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114000",
+      "datePublished": "2025-11-04",
+      "url": "https://podcasts.apple.com/us/podcast/technologies-of-care-and-resistance/id1814463234?i=1000735274126"
     },
     {
       "@type": "BlogPosting",
@@ -1826,7 +2258,23 @@
         "Affect, latency and haunting",
         "Algorithms and classification"
       ],
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113999",
       "url": "https://2026.sonicacts.com/biennial/biennial-2026/programme/symposium-block-1/"
+    },
+    {
+      "@type": "VisualArtwork",
+      "@id": "urn:uuid:08b9d46e-7cef-5648-867c-fcccea5e7069",
+      "name": "Transatlantic Drift",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "keywords": [
+        "Affect, latency and haunting",
+        "Borders and colonial administration"
+      ],
+      "description": "Flavia Dzodan (Artist and performer). Live listening performance during Heart Rests Twice Concert 4, using live weather data and code. Date refers to public presentation.",
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236113996",
+      "url": "https://2026.sonicacts.com/biennial/biennial-2026/programme/heart-rests-twice-concert-4/"
     },
     {
       "@type": "BlogPosting",
@@ -2168,6 +2616,7 @@
         "Affect, latency and haunting",
         "Borders and colonial administration"
       ],
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114224",
       "url": "https://plaarts.app/en/exhibitions/tryday-flavia-dzodan-v2-lab-for-the-unstable-media-rotterdam"
     },
     {
@@ -2182,7 +2631,8 @@
         "Affect, latency and haunting",
         "Borders and colonial administration"
       ],
-      "url": "https://www.santamonica.cat/en/participa-i-experimenta/creacio-i-experimentacio/crear-situacions/situacio-11--brain-rot-militar"
+      "sameAs": "https://pub.orcid.org/v3.0/0009-0000-7887-4419/work/236114225",
+      "url": "https://www.santamonica.cat/es/exposicions-i-activitats/exposicions/2026/boom-crash-candy-crush/activitats/conferencia-amb-flavia-dzodan"
     }
   ]
 }

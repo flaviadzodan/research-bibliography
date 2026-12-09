@@ -23,7 +23,14 @@ for c in cs:
  if e['issued']:assert value==[[int(n) for n in e['issued'].split('-')]]
 for e in r:
  assert e['issued']==(m[e['id']]['issued'] or '')
- assert e['author']==source['profile']['name'] and e['author_orcid']==source['profile']['orcid']
+ record=m[e['id']]
+ if record.get('contributor_only'):
+  assert not e['author'] and not e['author_orcid']
+  assert e['contributor']==source['profile']['name'] and e['contributor_orcid']==source['profile']['orcid']
+ else:
+  assert e['author']==' | '.join([source['profile']['name'],*record.get('coauthor_groups',[])])
+  assert e['author_orcid']==source['profile']['orcid']
+ assert e['orcid_put_code']==record.get('orcid_put_code','')
  if e['archived']:
   assert e['source_reported_issued']==e['historical_coverage'] and e['registry_publication_year']
 by_id = {c['id']: c for c in cs}

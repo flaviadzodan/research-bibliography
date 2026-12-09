@@ -271,7 +271,10 @@
         "feminism-public-counterpublics",
         "archives-publication"
       ],
-      "evidence_basis": "Reconciled bibliography and cited publication witness"
+      "evidence_basis": "Reconciled bibliography and cited publication witness",
+      "related": [
+        "programme-236113982"
+      ]
     },
     {
       "id": "work-015",
@@ -517,13 +520,16 @@
       "constellations": [
         "algorithms-classification"
       ],
-      "evidence_basis": "Reconciled bibliography and cited publication witness"
+      "evidence_basis": "Reconciled bibliography and cited publication witness",
+      "related": [
+        "programme-236113990"
+      ]
     },
     {
       "id": "work-029",
       "title": "Design for Decolonial Futures: How 17th-century Taxonomies Continue Shaping Our Technologies",
       "kind": "lecture",
-      "issued": "2019",
+      "issued": "2019-09-26",
       "date_basis": "public presentation",
       "language": "en",
       "venue": "Papanek Symposium, Porto",
@@ -531,7 +537,10 @@
       "constellations": [
         "algorithms-classification"
       ],
-      "evidence_basis": "Reconciled bibliography and cited publication witness"
+      "evidence_basis": "Papanek Symposium programme and Porto Design Biennale schedule",
+      "witness": "https://2019.portodesignbiennale.pt/en/events/papanek",
+      "corroborating_url": "https://www.bpb.de/system/files/dokument_pdf/bpb_SR_Transformative-Archive_Online_bf.pdf#page=51",
+      "orcid_put_code": "236113997"
     },
     {
       "id": "work-030",
@@ -549,8 +558,11 @@
       "evidence_basis": "Rietveld Sandberg Research event listing and retrospective programme documentation",
       "witness": "https://research.rietveldsandberg.nl/en/output/video%2B%2Bphotos%2Binaugural%2Blecture%2Bflavia%2Bdzodan%2Bamorino%2Blatente%2Blatent%2Bcupid/",
       "related": [
-        "amorino-print"
-      ]
+        "amorino-print",
+        "programme-236113992"
+      ],
+      "corroborating_url": "https://www.youtube.com/watch?v=jaW_r4RRO1A",
+      "orcid_put_code": "236113998"
     },
     {
       "id": "work-031",
@@ -562,7 +574,8 @@
       "venue": "V2_",
       "url": "https://v2.nl/people/flavia-dzodan/",
       "related": [
-        "orcid-v3"
+        "orcid-v3",
+        "programme-236113996"
       ],
       "witness": "https://v2.nl/wp-content/uploads/2026/05/jaarverslag2025red.pdf#page=6",
       "note": "The 2025 installation and later performances are distinct from the 2025 catalogue contribution.",
@@ -713,7 +726,10 @@
         "affect-latency-haunting",
         "archives-publication"
       ],
-      "evidence_basis": "Author’s publishing credit and project page"
+      "evidence_basis": "Author’s publishing credit and project page",
+      "related": [
+        "programme-236113991"
+      ]
     },
     {
       "id": "orcid-a04",
@@ -1121,8 +1137,8 @@
       "date_basis": "public presentation",
       "language": "en",
       "venue": "Arts Santa Mònica",
-      "url": "https://www.santamonica.cat/en/participa-i-experimenta/creacio-i-experimentacio/crear-situacions/situacio-11--brain-rot-militar",
-      "note": "Public presentation of the research and performance project. No private performance scripts or media included.",
+      "url": "https://www.santamonica.cat/es/exposicions-i-activitats/exposicions/2026/boom-crash-candy-crush/activitats/conferencia-amb-flavia-dzodan",
+      "note": "Lecture-performance in the Santa Mònica programme (crear) Situaciones #11, Barcelona.",
       "constellations": [
         "affect-latency-haunting",
         "borders-colonial-administration"
@@ -1130,7 +1146,9 @@
       "evidence_basis": "Reconciled bibliography and cited publication witness",
       "related": [
         "cd-20261106"
-      ]
+      ],
+      "orcid_put_code": "236114225",
+      "witness": "https://www.santamonica.cat/en/participa-i-experimenta/creacio-i-experimentacio/crear-situacions/situacio-11--brain-rot-militar"
     },
     {
       "id": "dispatch-000",
@@ -1669,7 +1687,10 @@
       "constellations": [
         "feminism-public-counterpublics"
       ],
-      "url": "https://medium.com/this-political-woman/tourist-attractions-displacements-and-feminist-resistance-6121b6f326bd"
+      "url": "https://medium.com/this-political-woman/tourist-attractions-displacements-and-feminist-resistance-6121b6f326bd",
+      "related": [
+        "programme-236113989"
+      ]
     },
     {
       "id": "item-22977348-1",
@@ -1828,7 +1849,9 @@
         "10.5281/zenodo.21266054"
       ],
       "note": "Video contribution to an online programme organised by System of Systems. Dzodan published her account of the presentation on 15 August 2021. The Zenodo collection preserves documentation.",
-      "evidence_basis": "Author’s account and host’s event programme"
+      "evidence_basis": "Author’s account and host’s event programme",
+      "corroborating_url": "https://www.youtube.com/watch?v=3vNyqa2cMz4",
+      "orcid_put_code": "236113987"
     },
     {
       "id": "affective-logistics-20260228",
@@ -1848,7 +1871,9 @@
         "ecoes-08-dzodan"
       ],
       "note": "Lecture and Q&A moderated by Hugo Esquinca. Paradiso and Sonic Acts realised the lecture through New Perspectives for Action, a Re-Imagine Europe project co-funded by the European Union.",
-      "evidence_basis": "Sonic Acts symposium programme and recording"
+      "evidence_basis": "Sonic Acts symposium programme and recording",
+      "corroborating_url": "https://shows.acast.com/sonicacts/episodes/flavia-dzodan-affective-logistics",
+      "orcid_put_code": "236113999"
     },
     {
       "id": "cd-20261106",
@@ -1867,8 +1892,584 @@
       "related": [
         "cd-20261126"
       ],
-      "note": "Audiovisual performance in V2_’s Tryday programme.",
-      "evidence_basis": "V2_ programme and dated event listing"
+      "note": "Dzodan developed this live audiovisual performance from work she installed in The Illusion of Thinking in December 2025.",
+      "evidence_basis": "V2_ programme and dated event listing",
+      "orcid_put_code": "236114224"
+    },
+    {
+      "id": "programme-236113989",
+      "title": "Tourist Attractions, Displacements and Feminist Resistance",
+      "kind": "lecture",
+      "issued": "2016-09-17",
+      "date_basis": "public presentation",
+      "venue": "Sexing the City, Leiden",
+      "url": "https://www.hera-single.de/wordpress/wp-content/uploads/Sexing_city_Final-Programme_Public-1.pdf#page=8",
+      "constellations": [
+        "feminism-public-counterpublics",
+        "borders-colonial-administration"
+      ],
+      "role": "Opening speaker",
+      "note": "Opening presentation in the public programme. Dzodan published the text on 19 September.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "witness": "https://medium.com/this-political-woman/tourist-attractions-displacements-and-feminist-resistance-6121b6f326bd",
+      "orcid_put_code": "236113989",
+      "related": [
+        "item-22977195-4"
+      ]
+    },
+    {
+      "id": "programme-236113982",
+      "title": "Dipsaus #09 — Flavia Dzodan’s feminism will be intersectional or it is bullshit!",
+      "kind": "interview",
+      "issued": "2017-03-08",
+      "date_basis": "publication",
+      "venue": "Dipsaus",
+      "url": "https://art19.com/shows/dipsaus/episodes/97f517ca-c30f-4ff6-9a2f-43fe3af608fd",
+      "constellations": [
+        "feminism-public-counterpublics"
+      ],
+      "role": "Interviewee",
+      "note": "Dipsaus interviewed Dzodan about the origins of her 2011 essay and her political work.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "language": "en",
+      "contributor_only": true,
+      "orcid_put_code": "236113982",
+      "related": [
+        "work-014"
+      ]
+    },
+    {
+      "id": "programme-236113983",
+      "title": "Our Collective Unconscious of Violence: On Networks and Discipline",
+      "kind": "lecture",
+      "issued": "2017-05-24",
+      "date_basis": "public presentation",
+      "venue": "Public Lives/Private Platform, University of Amsterdam / NICA",
+      "url": "https://politicsoftwitter.wordpress.com/schedule/",
+      "constellations": [
+        "feminism-public-counterpublics",
+        "algorithms-classification"
+      ],
+      "role": "Invited speaker",
+      "note": "Dzodan published her text the following day with an audio embed for the session and Q&A.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "witness": "https://medium.com/this-political-woman/our-collective-unconscious-of-violence-on-networks-and-discipline-90407dbd474c",
+      "orcid_put_code": "236113983"
+    },
+    {
+      "id": "programme-236113985",
+      "title": "Lecture at Progress Bar S02E08",
+      "kind": "lecture",
+      "issued": "2017-05-27",
+      "date_basis": "public presentation",
+      "venue": "Sonic Acts / Progress Bar, Paradiso Noord at Tolhuistuin, Amsterdam",
+      "url": "https://archive.sonicacts.com/portal/news/progress-bar-on-27-may.html",
+      "constellations": [
+        "feminism-public-counterpublics"
+      ],
+      "role": "Invited lecturer",
+      "note": "The Possibilities of Radical Consent is the edited transcript, published in October 2017.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "witness": "https://medium.com/this-political-woman/the-possibilities-of-radical-consent-65cc32cdc085",
+      "orcid_put_code": "236113985"
+    },
+    {
+      "id": "programme-236113990",
+      "title": "The Coloniality of the Algorithm",
+      "kind": "lecture",
+      "issued": "2019-02-23",
+      "date_basis": "public presentation",
+      "venue": "Sonic Acts Festival HEREAFTER, De Brakke Grond, Amsterdam",
+      "url": "https://2019.sonicacts.com/programme/algorithmic-oppression.html",
+      "constellations": [
+        "algorithms-classification",
+        "borders-colonial-administration"
+      ],
+      "role": "Lecturer",
+      "note": "Dzodan began developing this research in 2018 and presented it at Sonic Acts in February 2019.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "witness": "https://www.youtube.com/watch?v=JOgzQLnQcHI",
+      "corroborating_url": "https://sonicacts.substack.com/p/sonic-acts-2019-flavia-dzodan-the-ee5",
+      "orcid_put_code": "236113990",
+      "related": [
+        "work-028",
+        "programme-236114004",
+        "programme-236113986"
+      ]
+    },
+    {
+      "id": "programme-236113994",
+      "title": "Dipsaus #41 — An exclusive interview with Mona Eltahawy & #BoycottDeBalie",
+      "kind": "interview",
+      "issued": "2019-04-26",
+      "date_basis": "publication",
+      "venue": "Dipsaus",
+      "url": "https://art19.com/shows/dipsaus/episodes/5c118e7a-9cd1-48c9-a647-b83951357a7e",
+      "constellations": [
+        "feminism-public-counterpublics"
+      ],
+      "role": "Credited episode participant",
+      "note": "The episode credits Dzodan as a participant and identifies Mona Eltahawy as the featured interviewee.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "language": "en",
+      "contributor_only": true,
+      "orcid_put_code": "236113994"
+    },
+    {
+      "id": "programme-236112090",
+      "title": "Home Office Story by Flavia Dzodan",
+      "kind": "sound",
+      "issued": "2020",
+      "date_basis": "publication",
+      "venue": "sonsbeek20→24 online prelude",
+      "url": "https://web.archive.org/web/20230927092611/https://www.sonsbeek20-24.org/en/editorial-room/issue-one/coming-soon-home-office-story-flavia-dzodan/",
+      "constellations": [
+        "borders-colonial-administration",
+        "feminism-public-counterpublics"
+      ],
+      "role": "Artist and voice",
+      "note": "Dzodan made and voiced the first contribution to the Home Office Stories series for the sonsbeek20→24 prelude.",
+      "evidence_basis": "Archived sonsbeek work page and artist’s archive",
+      "language": "en",
+      "witness": "https://theresearchpapers.org/archive/sonsbeek20-24-home-office-story/",
+      "corroborating_url": "https://www.e-flux.com/announcements/315543/sonsbeek20-24force-times-distance",
+      "orcid_put_code": "236112090"
+    },
+    {
+      "id": "programme-236113984",
+      "title": "A Conversation on ~ the Power of Doing Nothing",
+      "kind": "discussion",
+      "issued": "2020-06-05",
+      "date_basis": "public presentation",
+      "venue": "Framer Framed / Ja Ja Ja Nee Nee Nee",
+      "url": "https://framerframed.nl/projecten/a-conversation-on-the-power-of-doing-nothing/",
+      "constellations": [
+        "feminism-public-counterpublics"
+      ],
+      "role": "Discussion participant",
+      "note": "A discussion with Quinsy Gario and Joy Mariama Smith. The audio documents the same event.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "witness": "https://ja-ja-ja-nee-nee-nee-1.castos.com/episodes/a-conversation-on-the-power-of-doing-nothing",
+      "orcid_put_code": "236113984"
+    },
+    {
+      "id": "programme-236113988",
+      "title": "Invited responses at Aeroponic Acts 2020: Bend It!",
+      "kind": "discussion",
+      "issued": "2020-08",
+      "date_basis": "public presentation",
+      "venue": "Dutch Art Institute",
+      "url": "https://dutchartinstitute.eu/page/15268/2020-aeroponic-acts-~-bend-it",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Invited respondent",
+      "note": "Invited responses to graduate presentations during the 25–27 August programme. DAI published accounts of the discussion.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "witness": "https://dutchartinstitute.eu/page/12055/simon-e-van-saarloos-science-without-man-the-musical",
+      "orcid_put_code": "236113988"
+    },
+    {
+      "id": "programme-236113981",
+      "title": "Introduction: Research Sandberg",
+      "kind": "lecture",
+      "issued": "2020-10-09",
+      "date_basis": "public presentation",
+      "venue": "Research Fellowships Symposium, Rietveld Sandberg Research",
+      "url": "https://www.youtube.com/watch?v=wIp8K5z-uPo&t=13752s",
+      "constellations": [
+        "archives-publication"
+      ],
+      "role": "Introductory speaker",
+      "note": "Dzodan introduces Research Sandberg at 3:49:12 in the full symposium recording.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "witness": "https://www.youtube.com/watch?v=wIp8K5z-uPo",
+      "orcid_put_code": "236113981"
+    },
+    {
+      "id": "programme-236114002",
+      "title": "Art talk for Enter the Ghost: Haunted Media Ecologies",
+      "kind": "discussion",
+      "issued": "2020-10-31",
+      "date_basis": "public presentation",
+      "venue": "Nieuw Dakota / Bradwolff Projects",
+      "url": "https://bradwolffprojects.nl/paula-enter-the-ghost/",
+      "constellations": [
+        "affect-latency-haunting",
+        "archives-publication"
+      ],
+      "role": "Discussant",
+      "note": "Paula Albuquerque in conversation with Dzodan and Tania Camara about the exhibition.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "orcid_put_code": "236114002"
+    },
+    {
+      "id": "programme-236113986",
+      "title": "The Coloniality of the Algorithm // Flavia Dzodan & Wayne Modest (take-over!)",
+      "kind": "discussion",
+      "issued": "2020-11-19",
+      "date_basis": "publication",
+      "venue": "Project Wiaspora #16, InScience Filmfestival, Nijmegen",
+      "url": "https://open.spotify.com/episode/1PT1g6pfJycpk0YrvVKXZs",
+      "constellations": [
+        "algorithms-classification",
+        "borders-colonial-administration"
+      ],
+      "role": "Conversation participant",
+      "note": "Recorded conversation with Wayne Modest for Project Wiaspora at InScience Filmfestival.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "language": "en",
+      "contributor_only": true,
+      "orcid_put_code": "236113986",
+      "related": [
+        "programme-236113990"
+      ]
+    },
+    {
+      "id": "programme-236114003",
+      "title": "(have you ever seen an ugly) Kaleidoscope? 1: Ouverture of Something that Never Ended",
+      "kind": "lecture",
+      "issued": "2021-03-17",
+      "date_basis": "public presentation",
+      "venue": "Sandberg Instituut / Rietveld Sandberg Research",
+      "url": "https://www.youtube.com/watch?v=jwCZCx5fPP4",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Co-convenor and co-presenter",
+      "note": "First lecture in the series developed with Metahaven.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "coauthor_groups": [
+        "Metahaven"
+      ],
+      "witness": "https://theresearchpapers.org/archive/metahaven-x-flavia-dzodan-have-you-ever-seen-an-ugly-kaleidoscope/",
+      "orcid_put_code": "236114003",
+      "related": [
+        "programme-236114005"
+      ]
+    },
+    {
+      "id": "programme-236114005",
+      "title": "(have you ever seen an ugly) Kaleidoscope? 2: Politics of Fake and Fiction",
+      "kind": "lecture",
+      "issued": "2021-04-07",
+      "date_basis": "public presentation",
+      "venue": "Sandberg Instituut / Rietveld Sandberg Research",
+      "url": "https://www.youtube.com/watch?v=l22-Z6p6IIc",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Co-convenor and co-presenter",
+      "note": "Second lecture in the series developed with Metahaven.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "coauthor_groups": [
+        "Metahaven"
+      ],
+      "witness": "https://theresearchpapers.org/archive/metahaven-x-flavia-dzodan-have-you-ever-seen-an-ugly-kaleidoscope/",
+      "orcid_put_code": "236114005",
+      "related": [
+        "programme-236114003"
+      ]
+    },
+    {
+      "id": "programme-236114001",
+      "title": "AI & Conflicts — Artificial Truth",
+      "kind": "discussion",
+      "issued": "2021-05-07",
+      "date_basis": "public presentation",
+      "venue": "Re:Humanism / MAXXI, Rome",
+      "url": "https://ai-conflicts.com/audio-video/a",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Panellist",
+      "note": "Panel with Federico Campagna and Metahaven, moderated by German Duarte.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "witness": "https://www.youtube.com/watch?v=z4H6Me9A9HI",
+      "corroborating_url": "https://www.unibz.it/assets/Documents/Faculty-Design/Research/Running/Enable/Resarch-Project-DesignConflicts.pdf#page=5",
+      "orcid_put_code": "236114001"
+    },
+    {
+      "id": "programme-236113993",
+      "title": "10 jaar Zwarte Piet is Racisme",
+      "kind": "interview",
+      "issued": "2021-11-10",
+      "date_basis": "public presentation",
+      "venue": "TivoliVredenburg / Dipsaus and Quinsy Gario",
+      "url": "https://www.tivolivredenburg.nl/agenda/10-jaar-zwarte-piet-is-racisme-10-11-2021/",
+      "constellations": [
+        "feminism-public-counterpublics"
+      ],
+      "role": "Interview guest",
+      "note": "Dzodan appeared as a guest in the interview marathon. Dipsaus later released audio of the event as episode 69.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "witness": "https://www.youtube.com/watch?v=sN4RTlP9nKA",
+      "corroborating_url": "https://www.dipsaus.org/exclusives-posts/2021/11/17/verslag-woensdag-1011-jubilea-10-jaar-zwarte-piet-is-racisme-amp-5-jaar-dipsaus",
+      "orcid_put_code": "236113993"
+    },
+    {
+      "id": "programme-236113995",
+      "title": "The Human Ratings System",
+      "kind": "discussion",
+      "issued": "2021-12-01",
+      "date_basis": "public presentation",
+      "venue": "Sandberg Instituut / Rietveld Sandberg Research",
+      "url": "https://research.rietveldsandberg.nl/en/events/the%2Bhuman%2Bratings%2Bsystem/",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Programme organiser, host and opening speaker",
+      "note": "Dzodan programmed the roundtable, hosted the discussion and delivered the opening address.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "witness": "https://www.youtube.com/watch?v=d4NaMpytfuE",
+      "corroborating_url": "https://theresearchpapers.org/archive/the-human-rating-system-a-roundtable/",
+      "orcid_put_code": "236113995"
+    },
+    {
+      "id": "programme-236114004",
+      "title": "The Coloniality of the Algorithm",
+      "kind": "lecture",
+      "issued": "2022-02-21",
+      "date_basis": "public presentation",
+      "venue": "MACBA, Convent Auditorium, Barcelona",
+      "url": "https://www.macba.cat/en/activities/the-coloniality-of-the-algorithm/",
+      "constellations": [
+        "algorithms-classification",
+        "borders-colonial-administration"
+      ],
+      "role": "Invited lecturer",
+      "note": "Public lecture in the Convent Auditorium. MACBA also published a separate radio interview and companion release.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "witness": "https://donestech.net/noticia/la-colonialitat-de-lalgoritme-flavia-dzodan",
+      "orcid_put_code": "236114004",
+      "related": [
+        "programme-236113990",
+        "programme-236110722"
+      ]
+    },
+    {
+      "id": "programme-236114006",
+      "title": "Deterritorializing Intelligence",
+      "kind": "discussion",
+      "issued": "2022-03-03",
+      "date_basis": "public presentation",
+      "venue": "Rietveld Sandberg Research",
+      "url": "https://research.rietveldsandberg.nl/en/events/deterritorializing%2Bintelligence/",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Panellist",
+      "note": "Dzodan joined the panel and Q&A. Femke Herregraven hosted and Rodrigo Ochigame delivered the keynote.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "witness": "https://www.youtube.com/watch?v=YyuKpzTYTO8",
+      "orcid_put_code": "236114006"
+    },
+    {
+      "id": "programme-236110722",
+      "title": "Son[i]a #352: Flavia Dzodan",
+      "kind": "interview",
+      "issued": "2022-05-13",
+      "date_basis": "publication",
+      "venue": "Radio Web MACBA",
+      "url": "https://rwm.macba.cat/es/podcasts/sonia-352-flavia-dzodan-2/",
+      "constellations": [
+        "algorithms-classification",
+        "borders-colonial-administration"
+      ],
+      "role": "Interviewee",
+      "note": "Main Spanish-language interview. MACBA published additional material from the same conversation in June.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "language": "es",
+      "contributor_only": true,
+      "orcid_put_code": "236110722",
+      "related": [
+        "programme-236111078",
+        "programme-236114004"
+      ]
+    },
+    {
+      "id": "programme-236111078",
+      "title": "Son[i]a #352. Flavia Dzodan. Escenas eliminadas",
+      "kind": "interview",
+      "issued": "2022-06-22",
+      "date_basis": "publication",
+      "venue": "Radio Web MACBA",
+      "url": "https://rwm.macba.cat/es/podcasts/sonia-352-flavia-dzodan-escenas-eliminadas/",
+      "constellations": [
+        "algorithms-classification",
+        "borders-colonial-administration"
+      ],
+      "role": "Interviewee",
+      "note": "Additional material from the conversation released on 13 May 2022.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "language": "es",
+      "contributor_only": true,
+      "orcid_put_code": "236111078",
+      "related": [
+        "programme-236110722"
+      ]
+    },
+    {
+      "id": "programme-236113991",
+      "title": "Symposium and Round Table Discussion on Algorithmic Cultures",
+      "kind": "discussion",
+      "issued": "2023-12-06",
+      "date_basis": "public presentation",
+      "venue": "Gerrit Rietveld Academie / Sandberg Instituut",
+      "url": "https://research.rietveldsandberg.nl/en/events/symposium%2Band%2Bround%2Btable%2Bdiscussion%2Bon%2Balgorithmic%2Bcultures%2B/",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Programme lead and roundtable participant",
+      "note": "The programme included a roundtable and the launch of Haptic Mournings.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "witness": "https://openresearch.amsterdam/en/page/112767/algorithmic-cultures",
+      "orcid_put_code": "236113991",
+      "related": [
+        "orcid-a03"
+      ]
+    },
+    {
+      "id": "programme-236113992",
+      "title": "Amorino Latente / Latent Cupid: The Impossibilities of Algorithmic Translation",
+      "kind": "lecture",
+      "issued": "2025-01-31",
+      "date_basis": "public presentation",
+      "venue": "KU Leuven / PALETTES, Unbound Dialogue symposium, Lovenjoel",
+      "url": "https://set.kuleuven.be/over-ons/groepsdiensten-en-faciliteiten/transfarm/news/research-exhibition-and-symposium-unbound-dialogue",
+      "constellations": [
+        "affect-latency-haunting",
+        "algorithms-classification"
+      ],
+      "role": "Invited lecturer",
+      "note": "Invited lecture at the Unbound Dialogue symposium in Lovenjoel.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "witness": "https://www.arts.kuleuven.be/art_history/timi-the-image-initiative",
+      "orcid_put_code": "236113992",
+      "related": [
+        "work-030"
+      ]
+    },
+    {
+      "id": "programme-236114008",
+      "title": "AI & Human Creativity?",
+      "kind": "discussion",
+      "issued": "2025-05-12",
+      "date_basis": "public presentation",
+      "venue": "Pakhuis de Zwijger / CoECI",
+      "url": "https://dezwijger.nl/programma/ai-human-creativity",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Panellist",
+      "note": "Public panel organised by Pakhuis de Zwijger and CoECI.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "witness": "https://www.youtube.com/watch?v=3pYQka313Pk",
+      "corroborating_url": "https://research.rietveldsandberg.nl/en/output/video%2Bcoeci%2Bevent%2Bai%2B%2Bhuman%2Bcreativity/",
+      "orcid_put_code": "236114008"
+    },
+    {
+      "id": "programme-236114010",
+      "title": "Unicorns, Forgetting, and Algorithmic Histories — Restless Grounds, episode 1",
+      "kind": "interview",
+      "issued": "2025-05-14",
+      "date_basis": "publication",
+      "venue": "ARIAS / Slow AI",
+      "url": "https://www.arias.amsterdam/projects/restless-grounds-podcast-episode-1",
+      "constellations": [
+        "algorithms-classification",
+        "archives-publication"
+      ],
+      "role": "Podcast guest",
+      "note": "Mariana Fernández Mora hosted the conversation with Dzodan, Zachary Formwalt and Carlo De Gaetano.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "witness": "https://podcasts.apple.com/us/podcast/unicorns-forgetting-and-algorithmic-histories/id1814463234?i=1000708505733",
+      "corroborating_url": "https://research.rietveldsandberg.nl/en/output/restless%2Bgrounds%2Bepisode%2B1%2Bunicorns%2Bforgetting%2Band%2Balgorithmic%2Bhistories/",
+      "orcid_put_code": "236114010"
+    },
+    {
+      "id": "programme-236114009",
+      "title": "Slow AI Symposium: Practices of Thinking, Sensing, and Refusing",
+      "kind": "discussion",
+      "issued": "2025-05-15",
+      "date_basis": "public presentation",
+      "venue": "ARIAS / AUAS and Algorithmic Cultures, Framer Framed",
+      "url": "https://www.arias.amsterdam/projects/slow-ai-symposium-practices-of-thinking-sensing-and-refusing",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Discussion participant",
+      "note": "ARIAS credits Dzodan among the contributors to the symposium conversations.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "orcid_put_code": "236114009"
+    },
+    {
+      "id": "programme-236114007",
+      "title": "Creating Responsible AI Tools with Artists",
+      "kind": "discussion",
+      "issued": "2025-06-13",
+      "date_basis": "public presentation",
+      "venue": "PublicSpaces conference, Pakhuis de Zwijger, Amsterdam",
+      "url": "https://proxy.publicspaces.net/en/session/creating-responsible-ai-tools-with-artists",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Panellist",
+      "note": "PublicSpaces released the session recording on 18 June.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "witness": "https://video.publicspaces.net/videos/watch/1d5c1ae3-e2b7-475b-96a3-914ac1f0baec",
+      "corroborating_url": "https://research.rietveldsandberg.nl/en/output/video%2Bcreating%2Bresponsible%2Bai%2Btools%2Bwith%2Bartists/",
+      "orcid_put_code": "236114007"
+    },
+    {
+      "id": "programme-236114000",
+      "title": "Technologies of Care and Resistance — Restless Grounds",
+      "kind": "interview",
+      "issued": "2025-11-04",
+      "date_basis": "publication",
+      "venue": "ARIAS / Slow AI",
+      "url": "https://podcasts.apple.com/us/podcast/technologies-of-care-and-resistance/id1814463234?i=1000735274126",
+      "constellations": [
+        "algorithms-classification"
+      ],
+      "role": "Podcast guest",
+      "note": "Mariana Fernández Mora hosted this conversation with Dzodan, Sabine Niederer and Janine Armin.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "contributor_only": true,
+      "orcid_put_code": "236114000"
+    },
+    {
+      "id": "programme-236113996",
+      "title": "Transatlantic Drift",
+      "kind": "artwork",
+      "issued": "2026-03-19",
+      "date_basis": "public presentation",
+      "venue": "Sonic Acts Biennial, murmur, Amsterdam",
+      "url": "https://2026.sonicacts.com/biennial/biennial-2026/programme/heart-rests-twice-concert-4/",
+      "constellations": [
+        "affect-latency-haunting",
+        "borders-colonial-administration"
+      ],
+      "role": "Artist and performer",
+      "note": "Live listening performance during Heart Rests Twice Concert 4, using live weather data and code.",
+      "evidence_basis": "Public programme or release listing and ORCID work record",
+      "witness": "https://doubleamagazine.com/after-the-act-reflections-on-sonic-acts-biennial-2026/",
+      "orcid_put_code": "236113996",
+      "related": [
+        "work-031"
+      ]
     }
   ]
 }

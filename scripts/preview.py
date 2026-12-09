@@ -24,6 +24,10 @@ def row(entry):
     if entry.get("url"):
         title = link(entry["title"], entry["url"])
     details = [entry["kind"].replace("-", " ").capitalize(), entry.get("venue")]
+    if entry.get("role"):
+        details.append("Flavia Dzodan · " + entry["role"])
+    if entry.get("coauthor_groups"):
+        details.append("With " + ", ".join(entry["coauthor_groups"]))
     if entry.get("publisher"):
         details.append("Publisher: " + entry["publisher"])
     if entry.get("funder"):

@@ -27,6 +27,9 @@ stypes={'web-essay':'BlogPosting','newspaper-article':'NewsArticle','magazine-ar
 labels['video'] = 'Video contribution'
 csltypes['video'] = 'motion_picture'
 stypes['video'] = 'VideoObject'
+labels.update({'discussion':'Public discussion', 'interview':'Interview / podcast', 'sound':'Sound work'})
+csltypes.update({'discussion':'speech', 'interview':'interview', 'sound':'broadcast'})
+stypes.update({'discussion':'CreativeWork', 'interview':'CreativeWork', 'sound':'AudioObject'})
 pid=p['about']+'#flavia-dzodan'
 uid=lambda i:'urn:uuid:'+str(uuid.uuid5(uuid.NAMESPACE_URL,pid+'/'+i))
 estab={e['id']:e for e in entries}
@@ -52,13 +55,22 @@ for e in entries:
  assert all(d in seen for d in e.get('archives',[]))
 entries=sorted(entries,key=lambda e:(e['issued'] or '9999',e['id']))
 links=lambda e: [(lab,e[key]) for lab,key in [('Publication or authorized listing','url'),('Source witness','witness'),('Corroborating source','corroborating_url')] if e.get(key)]+[('Preservation record (separate edition or collection)','https://doi.org/'+d) for d in e.get('archives',[])]
+def orcid_work_url(e):
+ return 'https://pub.orcid.org/v3.0/'+p['orcid'].rstrip('/').split('/')[-1]+'/work/'+e['orcid_put_code']
+
+def credited_names(e):
+ return [p['name'], *e.get('coauthor_groups', [])]
+
 def archive_dates(e):
  return (f"Source-reported issue date or range: {e['historical_coverage']}. "
          f"DataCite publication year: {e['registry_publication_year']}. "
          f"Zenodo deposit date: {e['archived']}. DOI registration date: {e['doi_registered']}.")
 
 def citation_note(e):
- parts = [e.get('note', '')]
+ parts = []
+ if e.get('role'):
+  parts.append(p['name']+' ('+e['role']+').')
+ parts.append(e.get('note', ''))
  if e.get('archived'):
   parts.append(archive_dates(e))
  elif e['date_basis'] not in ('publication', 'undated'):
@@ -72,7 +84,15 @@ def citation_note(e):
 def person():
  return {'@type':'Person','@id':pid,'name':p['name'],'givenName':p['given'],'familyName':p['family'],'url':p['about'],'sameAs':[p['orcid']],'description':p['description'],'identifier':{'@type':'PropertyValue','propertyID':'ORCID','value':p['orcid'].split('/')[-1],'url':p['orcid']}}
 def work(e):
- a={'@type':stypes[e['kind']],'@id':uid(e['id']),'name':e['title'],'author':{'@id':pid},'inLanguage':e['language'],'keywords':[groups[g] for g in e['constellations']]}
+ a={'@type':stypes[e['kind']],'@id':uid(e['id']),'name':e['title']}
+ credit = 'contributor' if e.get('contributor_only') else 'author'
+ a[credit]={'@id':pid}
+ if e.get('coauthor_groups'):
+  a[credit]=[a[credit]]+[{'@type':'Organization','name':n} for n in e['coauthor_groups']]
+ if e.get('language'):a['inLanguage']=e['language']
+ a['keywords']=[groups[g] for g in e['constellations']]
+ if e.get('role'):a['description']=citation_note(e)
+ if e.get('orcid_put_code'):a['sameAs']=orcid_work_url(e)
  if e['issued'] and e['date_basis']=='publication':a['datePublished']=e['issued']
  if e.get('archived'):
   a['dateCreated']=e['archived']
@@ -96,7 +116,10 @@ def csl_name(name):
  g,sep,f=name.strip().rpartition(' ')
  return {'given':g,'family':f} if sep else {'literal':name}
 def csl(e):
- a={'id':e['id'],'type':csltypes[e['kind']],'title':e['title'],'author':[{'given':p['given'],'family':p['family']}],'language':e['language']}
+ a={'id':e['id'],'type':csltypes[e['kind']],'title':e['title']}
+ names=[{'given':p['given'],'family':p['family']}] + [{'literal':n} for n in e.get('coauthor_groups',[])]
+ a['contributor' if e.get('contributor_only') else 'author']=names
+ if e.get('language'):a['language']=e['language']
  if e['issued']:a['issued']={'date-parts':[[int(n) for n in e['issued'].split('-')]]}
  for x,y in [('venue','container-title'),('url','URL'),('doi','DOI'),('pages','page'),('isbn','ISBN'),('issn','ISSN'),('publisher','publisher')]:
   if e.get(x) and not (x=='isbn' and e.get('isbn_role')=='container'):a[y]=e[x]
@@ -112,7 +135,12 @@ def tex(s):
  return ''.join(conv.get(c,c) for c in s)
 def bib(e):
  a=csl(e)
- pairs=[('title','{'+tex(e['title'])+'}'),('author','Dzodan, Flavia')]
+ pairs=[('title','{'+tex(e['title'])+'}')]
+ if e.get('contributor_only'):
+  pairs.append(('contributor','Dzodan, Flavia'))
+ else:
+  names=['Dzodan, Flavia']+['{'+tex(n)+'}' for n in e.get('coauthor_groups',[])]
+  pairs.append(('author',' and '.join(names)))
  if e['issued']:
   pairs.append(('year',e['issued'][:4]));pairs.append(('date',e['issued']))
  if e.get('venue') and e['kind'] not in ('book','micropublication','archive-edition','archive-collection'):pairs.append(({'chapter':'booktitle','newspaper-article':'journal','magazine-article':'journal'}.get(e['kind'],'howpublished'),tex(e['venue'])))
@@ -168,23 +196,28 @@ main='<h1>Research constellations</h1><p>These are reading paths, not exclusive 
 for gid,g in groups.items():main+=f'<section id="{gid}"><h2>{h(g)}</h2>'+list_([e for e in entries if gid in e['constellations']],'../')+'</section>'
 htmlfile('constellations/','Research constellations',main,graph(person(),{'@type':'CollectionPage','name':'Research constellations','about':{'@id':pid}}),'../')
 for e in entries:
- es=[('Record type',labels[e['kind']]),('Date',info(e)),('Venue',e.get('venue')),('Publisher',e.get('publisher')),('Publication financed by',e.get('funder')),('Page count',e.get('page_count')),('Pages',e.get('pages') or (('Starts p. '+e['start_page']) if e.get('start_page') else None)),('Edition ISBN' if e.get('isbn_role')=='self' else 'Container ISBN',e.get('isbn')),('Source-reported issue date or range',e.get('historical_coverage')),('DataCite publication year',e.get('registry_publication_year')),('Zenodo deposit date',e.get('archived')),('DOI registration date',e.get('doi_registered')),('Existing DOI',e.get('doi')),('Concept DOI (same archive family)',e.get('concept_doi')),('Evidence',e['evidence_basis'])]
+ es=[('Record type',labels[e['kind']]),('Date',info(e)),('Flavia Dzodan’s role',e.get('role')),('Venue',e.get('venue')),('Publisher',e.get('publisher')),('Publication financed by',e.get('funder')),('Page count',e.get('page_count')),('Pages',e.get('pages') or (('Starts p. '+e['start_page']) if e.get('start_page') else None)),('Edition ISBN' if e.get('isbn_role')=='self' else 'Container ISBN',e.get('isbn')),('Source-reported issue date or range',e.get('historical_coverage')),('DataCite publication year',e.get('registry_publication_year')),('Zenodo deposit date',e.get('archived')),('DOI registration date',e.get('doi_registered')),('Existing DOI',e.get('doi')),('Concept DOI (same archive family)',e.get('concept_doi')),('Evidence',e['evidence_basis'])]
  lines=''.join('<dt>'+h(k)+'</dt><dd>'+h(v)+'</dd>' for k,v in es if v)
  src=''.join('<li>'+A(label,url)+'</li>' for label,url in links(e))
+ if e.get('orcid_put_code'):src+='<li>'+A('Public ORCID work record',orcid_work_url(e))+'</li>'
  rel=' · '.join(A(estab[i]['title'],'../'+i+'/index.html') for i in e.get('related',[])+([e['translation_of']] if e.get('translation_of') else []))
  tags=' · '.join(A(groups[i],'../../constellations/index.html#'+i) for i in e['constellations'])
- main='<h1>'+h(e['title'])+'</h1><p>Flavia Dzodan</p><dl>'+lines+'</dl><p>'+h(e.get('note',''))+'</p><ul>'+src+'</ul>'+('<p>Related work: '+rel+'</p>' if rel else '')+'<p>'+tags+'</p>'
+ main='<h1>'+h(e['title'])+'</h1><p>'+h(' · '.join(credited_names(e)))+'</p><dl>'+lines+'</dl><p>'+h(e.get('note',''))+'</p><ul>'+src+'</ul>'+('<p>Related work: '+rel+'</p>' if rel else '')+'<p>'+tags+'</p>'
  htmlfile('works/'+e['id']+'/',e['title'],main,graph(person(),work(e)),'../../')
 write('style.css',(root/'scripts/site.css').read_text())
 write('.nojekyll','')
 write('exports/bibliography.csl.json',dump([csl(e) for e in entries]))
 write('exports/bibliography.bib','% Generated from data/catalogue.json. UTF-8. Full dates use the BibLaTeX date field; year is retained for BibTeX.\n\n'+'\n\n'.join(map(bib,entries))+'\n')
 write('exports/schema.jsonld',dump(graph(person(),*[work(e) for e in entries])))
-fields=['id','title','author','author_orcid','kind','issued','date_basis','historical_coverage','source_reported_issued','registry_publication_year','archived','doi_registered','venue','publisher','funder','language','page_count','pages','start_page','isbn','isbn_role','issn','doi','concept_doi','url','witness','corroborating_url','archives','constellations','editors','translation_of','related','evidence_basis','note']
+fields=['id','title','author','author_orcid','kind','issued','date_basis','historical_coverage','source_reported_issued','registry_publication_year','archived','doi_registered','venue','publisher','funder','language','page_count','pages','start_page','isbn','isbn_role','issn','doi','concept_doi','url','witness','corroborating_url','archives','constellations','editors','translation_of','related','evidence_basis','note','role','contributor','contributor_orcid','orcid_put_code']
 f=io.StringIO(); w=csv.DictWriter(f,fieldnames=fields);w.writeheader()
 for e in entries:
  row={k:' | '.join(v) if isinstance(v,list) else v for k,v in e.items() if k in fields}
- row.update(author=p['name'],author_orcid=p['orcid'],source_reported_issued=e.get('historical_coverage',''))
+ if e.get('contributor_only'):
+  row.update(contributor=p['name'],contributor_orcid=p['orcid'])
+ else:
+  row.update(author=' | '.join(credited_names(e)),author_orcid=p['orcid'])
+ row['source_reported_issued']=e.get('historical_coverage','')
  w.writerow(row)
 write('exports/bibliography.csv',f.getvalue())
 if opts.release:
