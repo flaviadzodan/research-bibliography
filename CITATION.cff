@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this bibliographic dataset, cite this repository. Cite individual research outputs from their original or authorized edition records."
+title: "Flavia Dzodan: Research Bibliography"
+type: dataset
+authors:
+  - family-names: Dzodan
+    given-names: Flavia
+    orcid: "https://orcid.org/0009-0000-7887-4419"
+abstract: "Bibliographic metadata for the independent research practice of Flavia Dzodan, with original issues, translations, presentations and preservation records distinguished."
+repository-code: "https://github.com/flaviadzodan/research-bibliography"
+url: "https://flaviadzodan.github.io/research-bibliography/"

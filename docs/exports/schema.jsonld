@@ -1,0 +1,2188 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://theresearchpapers.org/about.html#flavia-dzodan",
+      "name": "Flavia Dzodan",
+      "givenName": "Flavia",
+      "familyName": "Dzodan",
+      "url": "https://theresearchpapers.org/about.html",
+      "sameAs": [
+        "https://orcid.org/0009-0000-7887-4419"
+      ],
+      "description": "Artist, researcher and theorist working across writing, archival research, sound, moving image and computational performance.",
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "ORCID",
+        "value": "0009-0000-7887-4419",
+        "url": "https://orcid.org/0009-0000-7887-4419"
+      }
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:75293d91-e9c9-52be-97f9-2d27775d3da4",
+      "name": "Mens sana in corpore sano",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/mens-sana-in-corpore-sano/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:4ae1bf3b-3082-5ead-8ad4-336050b7161c",
+      "name": "Some thoughts on feminist theory that somewhat irk me",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/some-thoughts-on-feminist-theory-that-somewhat-irk/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:ed7f9f97-bde3-5c1b-95a8-1c67cee8c6df",
+      "name": "VOICES of Conservative Women",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/voices-of-conservative-women/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:c5c54837-f5d8-5d3c-87b3-6359f53b2b6b",
+      "name": "Liberty and Freedom: Racism, feminism and banning the veil",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/liberty-and-freedom-racism-feminism-and-banning/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:4bde4a32-decd-5cb9-8ddd-a40a45173962",
+      "name": "You say fidelity, I say private property",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/you-say-fidelity-i-say-private-property/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:8b43825a-1447-5f9b-9aa8-75b2c2370a52",
+      "name": "Mono or poly: my anarchy is on your case",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/mono-or-poly-my-anarchy-is-on-your-case/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:0dcea3ca-ea84-5019-84d7-e00fb30198c5",
+      "name": "On Pamela Geller and her allies: How a Lunatic, Racist Blogger Is Fanning Hate against Muslims",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/on-pamela-geller-and-her-allies-how-a-lunatic/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:a2cfaf2a-5611-58a5-a577-2a4d0afbd683",
+      "name": "War, feminism and intersectionality",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/war-feminism-and-intersectionality/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:23ab48d0-b77b-5459-bf3b-1a807d84ddfe",
+      "name": "On a screen, where all data are created seemingly equal, where does she get her idea of authority?",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/on-a-screen-where-all-data-are-created-seemingly/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:1c645e70-1eed-57ba-95a3-b71269370f37",
+      "name": "Not a token of appreciation",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/not-a-token-of-appreciation/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:96aa699c-2270-5ca3-b1b1-6e91263583f0",
+      "name": "Understanding autochtoon privilege",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Racialicious / Red Light Politics"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/understanding-autochtoon-privilege/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:dadc3180-4689-527b-8dea-4b959794c01b",
+      "name": "Do these bars make me look fat?",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/do-these-bars-make-me-look-fat/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:a19c0004-215a-55e3-93e2-293e138f3819",
+      "name": "Saving the defiled nation: integration, national discourse and capitalism",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Research Papers"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977040"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/saving-the-defiled-nation-integration-national/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:5c11d480-eac8-5896-90bb-2a8c6b610790",
+      "name": "Liberty, equality and fraternity for some; miniature French flags for others!",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2011-05-23",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977348"
+        }
+      ]
+    },
+    {
+      "@type": "NewsArticle",
+      "@id": "urn:uuid:3e2e9702-f446-5335-83eb-9158683f79bb",
+      "name": "The IMF has too long defined our southern lives",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2011-05-25",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Guardian"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977348"
+        }
+      ],
+      "url": "https://www.theguardian.com/business/2011/may/25/imf-argentinian-dominique-strauss-kahn"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:5b9579e1-0c4a-58a2-954a-c41ced8facaa",
+      "name": "Halliburton is the reason I do not care about the glass ceiling",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2011-06-30",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977348"
+        }
+      ],
+      "url": "https://tigerbeatdown.com/2011/06/30/halliburton-is-the-reason-i-do-not-care-about-the-glass-ceiling/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:bc7f6da6-26e9-5033-a521-e11d06dbc5a6",
+      "name": "Systems that force us to lie",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2011-07-04",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977348"
+        }
+      ]
+    },
+    {
+      "@type": "NewsArticle",
+      "@id": "urn:uuid:caf6d872-cde8-515a-a081-8ddacdd66f1a",
+      "name": "Argentina's big step towards true sexual equality",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2011-09-02",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Guardian"
+      },
+      "url": "https://www.theguardian.com/commentisfree/2011/sep/02/argentina-sexual-equality-trans-people"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:20d60738-5463-5a18-aca6-17e31085376a",
+      "name": "In the name of safety: the multi-national anti immigration industry and their billionaire profits",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2011-10-07",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21279967"
+        }
+      ],
+      "url": "https://tigerbeatdown.com/2011/10/07/in-the-name-of-safety-the-multi-national-anti-immigration-industry-and-their-billionaire-profits/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:e454d815-6e7a-527d-b96b-0995d43ea9ed",
+      "name": "My Feminism Will Be Intersectional or It Will Be Bullshit!",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics",
+        "Archives, circulation and publication"
+      ],
+      "datePublished": "2011-10-10",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21277861"
+        }
+      ],
+      "url": "https://tigerbeatdown.com/2011/10/10/my-feminism-will-be-intersectional-or-it-will-be-bullshit/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:cc74d912-82d0-5f8f-baa5-d3b35dbff872",
+      "name": "Come one, come all! Feminist and Social Justice blogging as performance and bloodshed",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics",
+        "Archives, circulation and publication"
+      ],
+      "datePublished": "2011-10-17",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "url": "https://tigerbeatdown.com/2011/10/17/come-one-come-all-bloggers-bear-it-all-out-feminist-and-social-justice-blogging-as-performance-and-bloodshed/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:e47b40cc-7ee8-5cf4-ad62-e67734a43d9c",
+      "name": "A disobedient woman: Cristina Fernandez re-elected President of Argentina",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2011-10-25",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Global Comment"
+      },
+      "url": "https://globalcomment.com/a-disobedient-woman-cristina-fernandez-re-elected-president-of-argentina/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:3f1959d6-cd9f-52e1-8d81-fd1329ad5908",
+      "name": "If you protest racism during Black Face season in The Netherlands, you will be beaten up and arrested",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2011-11-14",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21279967"
+        }
+      ],
+      "url": "https://tigerbeatdown.com/2011/11/14/if-you-protest-racism-during-black-face-season-in-the-netherlands-you-will-be-beaten-up-and-arrested/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:0f8095d7-e85d-58f7-b290-a4b97adf3a32",
+      "name": "Is Europe finally giving up on the illusion of democratic representation?",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2011-12-08",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Global Comment"
+      },
+      "url": "https://globalcomment.com/is-europe-finally-giving-up-on-the-illusion-of-democratic-representation/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:dc58a5d5-a5b8-52e1-9f76-c34114647e3d",
+      "name": "Hugo Schwyzer wants to jizz on the face of feminism, but not why you’d think",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2012-01-12",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "url": "https://tigerbeatdown.com/2012/01/12/hugo-schwyzer-wants-to-jizz-on-the-face-of-feminism-but-not-why-you%E2%80%99d-think/"
+    },
+    {
+      "@type": "NewsArticle",
+      "@id": "urn:uuid:fbb05f2a-4c0c-5ca3-b81f-e9a054f6ca0a",
+      "name": "Falklands colonialism is coming from David Cameron, not Argentina",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2012-01-19",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Guardian"
+      },
+      "url": "https://www.theguardian.com/commentisfree/2012/jan/19/falklands-colonialism-david-cameron-argentina"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:df8399b8-28ca-569d-8f80-7bf214f94a6a",
+      "name": "Those who die to keep us safe: European Union’s Frontex and the administration of immigrants",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2012-02-02",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21279967"
+        }
+      ],
+      "url": "https://tigerbeatdown.com/2012/02/02/those-who-die-to-keep-us-safe-european-union%E2%80%99s-frontex-and-the-administration-of-immigrants/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:36562042-2dd2-50e2-bbb7-7c1c1a61cc17",
+      "name": "Networks of racist hatred, the hidden side of the European Union",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2012-02-21",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Global Comment"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21281387"
+        }
+      ],
+      "url": "https://globalcomment.com/networks-of-racist-hatred-the-hidden-side-of-the-european-union/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:bbd19387-0060-5983-8b21-156b1e850630",
+      "name": "Dominique Strauss Kahn, International Man of Misogyny",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2012-04-02",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "xoJane"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977348"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:e80753a8-785d-5871-a6fb-0e8bc5e2013a",
+      "name": "Remembering the dead: what have we learned 67 years after the end of WWII?",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2012-05-01",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21279967"
+        }
+      ],
+      "url": "https://tigerbeatdown.com/2012/05/01/remembering-the-dead-what-have-we-learned-67-years-after-the-end-of-wwii/"
+    },
+    {
+      "@type": "Article",
+      "@id": "urn:uuid:163c0ff9-6719-5b27-bad8-1415a1bcb324",
+      "name": "“Vague Crimes”: Dominique Strauss Kahn and Protecting Predators in France",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2012-05-08",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Global Comment"
+      },
+      "url": "https://globalcomment.com/vague-crimes-dominique-strauss-kahn-and-protecting-predators-in-france/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:507c2255-e338-5f02-a1f1-cd9948215307",
+      "name": "Spain’s New Summer of Discontent",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2012-07-17",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Global Comment"
+      },
+      "url": "https://globalcomment.com/spains-new-summer-of-discontent/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:326a977f-78cc-5cb9-9e0b-87d3412863f9",
+      "name": "Taking on the media: Mexico’s unprecedented protests against Televisa",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2012-08-02",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Global Comment"
+      },
+      "url": "https://globalcomment.com/mexicos-unprecedented-protests-against-televisa/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:05e9ee4f-1356-5707-a691-3748d53ec1a4",
+      "name": "Playing Politics: How the Struggle Between Ecuador, the US and UK Leaves Women Behind.",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2012-08-23",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Global Comment"
+      },
+      "url": "https://globalcomment.com/how-the-struggle-between-ecuador-the-us-and-uk-leaves-women-behind/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:b008c9a5-3e42-53ec-8ff1-3733368b6e1c",
+      "name": "The Netherlands Looks Tentatively to the Left",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2012-09-04",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Global Comment"
+      },
+      "url": "https://globalcomment.com/the-netherlands-looks-tentatively-to-the-left/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:048eaabf-6277-531b-8bbd-93b17b9d5086",
+      "name": "Horse meat, gender and food sovereignty",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2013-03-11",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Tiger Beatdown"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977195"
+        }
+      ]
+    },
+    {
+      "@type": "Article",
+      "@id": "urn:uuid:1345c6c8-06d8-57ac-9030-879bceb1e13f",
+      "name": "A New Pope, More Old Traditions and Shady Associations",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2013-03-15",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Dissent"
+      },
+      "url": "https://dissentmagazine.org/online_articles/a-new-pope-more-old-traditions-and-shady-associations/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:f38dfffb-dc9e-59e9-8951-6d87fe69558b",
+      "name": "US Centrism and inhabiting a non space in #femfuture",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2013-04-10",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Red Light Politics"
+      },
+      "url": "http://www.redlightpolitics.info/post/47611939840/us-centrism-and-inhabiting-a-non-space-in-femfuture"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:c9aec550-1042-5ba3-8f53-ace55f2d386e",
+      "name": "H is for hubris, Hugo; S is for sordid, Schwyzer",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2013-08-04",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Red Light Politics"
+      },
+      "url": "http://www.redlightpolitics.info/post/57329483311/h-is-for-hubris-hugo-s-is-for-sordid-schwyzer"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:af805c11-9709-5be3-bf0e-b6e5df68a9cd",
+      "name": "Yes, this IS ABOUT RACE",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2013-08-13",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Red Light Politics"
+      },
+      "url": "http://www.redlightpolitics.info/post/58141500651/yes-this-is-about-race"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:027832e6-cbc6-57c5-afcd-1e2e1390e897",
+      "name": "Euthanasia as a Dutch neoliberal success story",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2016-06-30",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Medium"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21282922"
+        }
+      ],
+      "url": "https://medium.com/@flaviadzodan/euthanasia-as-a-dutch-neoliberal-success-story-23c0a1e13940"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:290b875e-b7e1-5b31-a70b-fd77a91ae172",
+      "name": "Clean Eating and Dirty Women",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2016-08-03",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Medium / This Political Woman"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977195"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:50019202-fef2-59f0-9e47-4c5676cdc6f4",
+      "name": "My feminism will be capitalist, appropriative and bullshit merchandise",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics",
+        "Archives, circulation and publication"
+      ],
+      "datePublished": "2016-08-09",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Athena Talks (Medium)"
+      },
+      "url": "https://medium.com/@flaviadzodan/my-feminism-will-be-capitalist-appropriative-and-bullshit-merchandise-d1064490d8fb"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:82aeafa3-7815-5e2f-93aa-c6420fd7df51",
+      "name": "Don't throw sand over my eyes: On the burkini ban and European cruelty",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2016-08-24",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Medium / This Political Woman"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977195"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:71cccd39-07fb-592a-99e6-4536251c379b",
+      "name": "Tourist Attractions, Displacements and Feminist Resistance",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2016-09-19",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Medium / This Political Woman"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977195"
+        }
+      ],
+      "url": "https://medium.com/this-political-woman/tourist-attractions-displacements-and-feminist-resistance-6121b6f326bd"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:fffa696e-6480-51e6-8514-7b839b4a86b9",
+      "name": "A simplified political history of Big Data",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "datePublished": "2016-12-16",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Political Woman"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21220760"
+        }
+      ],
+      "url": "https://medium.com/this-political-woman/a-simplified-political-history-of-data-26935bdc5082"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:59275bab-4b0e-5766-8398-8ab933a9f4f1",
+      "name": "Private Internet and Public Streets",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "datePublished": "2016-12-22",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Political Woman"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21220760"
+        }
+      ],
+      "url": "https://medium.com/this-political-woman/private-internet-and-public-streets-38c1e3f80e0d"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:c7717bba-830f-564a-80e4-7710280f935e",
+      "name": "Surveys, Vigilance and the Myth of Neutral Data",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "datePublished": "2016-12-28",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Political Woman"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21220760"
+        }
+      ],
+      "url": "https://medium.com/this-political-woman/surveys-vigilance-and-the-myth-of-neutral-data-67eddea5e6b7"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:1ca25635-4ccb-5cc2-a674-5fcad5d4c79f",
+      "name": "The new Alt-Feminism, when white supremacy met women's empowerment",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2017-01-06",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Medium / This Political Woman"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977432"
+        }
+      ]
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:ef8d4b88-e65a-5acc-9a45-713ec7946c2d",
+      "name": "When white fears become Big Data: racist emotions and the populists who love them",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "datePublished": "2017-01-13",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Political Woman"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21220760"
+        }
+      ],
+      "url": "https://medium.com/this-political-woman/when-white-fears-become-big-data-racist-emotions-and-the-populists-who-love-them-9ccf8e1ef1b2"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:3a651ff9-d28d-5639-8c6f-ebbea04eed48",
+      "name": "Alt-Feminism and the white nationalist women who love it",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2017-03-07",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Medium / This Political Woman"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22977432"
+        }
+      ]
+    },
+    {
+      "@type": "NewsArticle",
+      "@id": "urn:uuid:643e6cd8-2620-51e2-9081-93a725050a7e",
+      "name": "In the ‘tolerant’ Netherlands, solidarity is for white women",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2017-05-14",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "The Washington Post"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21282922"
+        }
+      ],
+      "url": "https://www.washingtonpost.com/news/global-opinions/wp/2017/05/14/in-the-tolerant-netherlands-solidarity-is-for-white-women/"
+    },
+    {
+      "@type": "Article",
+      "@id": "urn:uuid:820f3b91-fda9-5b01-931f-fdeba1ff9521",
+      "name": "How The Correspondent is faking an inclusive image",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2018-11-26",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "OneWorld"
+      },
+      "url": "https://www.oneworld.nl/mensenrechten/diversity-as-a-marketingtool/"
+    },
+    {
+      "@type": "Article",
+      "@id": "urn:uuid:b5a729ea-fb44-5936-abb1-8a714da04ddc",
+      "name": "Hoe De Correspondent een inclusief imago faket",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "nl",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2018-11-26",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "OneWorld"
+      },
+      "url": "https://www.oneworld.nl/mensenrechten/hoe-the-correspondent-een-inclusief-imago-faket/"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "urn:uuid:d36c0d16-6e71-5761-9f66-93129c2611a8",
+      "name": "Algorithms as Cartomancy",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "datePublished": "2019",
+      "publisher": {
+        "@type": "Organization",
+        "name": "PUB"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "Schemas of Uncertainty: Soothsayers and Soft AI",
+        "isbn": "978-90-9031843-1"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21220760"
+        }
+      ],
+      "url": "https://pub.sandberg.nl/publications/schemas-of-uncertainty"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "urn:uuid:03816af2-b7ba-5f8f-a3be-972c6cc68056",
+      "name": "The Coloniality of the Algorithm",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "datePublished": "2019",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sonic Acts Press"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "Hereafter",
+        "isbn": "978-90-823216-5-4"
+      },
+      "url": "https://sonicacts.com/archive/book--hereafter--sonic-acts-2019"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:eb49018e-62e7-57e9-8d8d-c09425c9cf8b",
+      "name": "Design for Decolonial Futures: How 17th-century Taxonomies Continue Shaping Our Technologies",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "url": "https://papanek.org/symposium/real-world/"
+    },
+    {
+      "@type": "Article",
+      "@id": "urn:uuid:8ef60439-4950-5a29-b63a-58b71cfe1f11",
+      "name": "Gidsland",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "datePublished": "2019-02-17",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Popula"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21282922"
+        }
+      ],
+      "url": "https://popula.com/2019/02/17/gidsland/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "urn:uuid:07c616a0-f27b-5ff6-ac12-49ca75b92b82",
+      "name": "The Temperature at the Border",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration",
+        "Algorithms and classification"
+      ],
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.21266054"
+        }
+      ],
+      "url": "https://theresearchpapers.org/archive/the-temperature-at-the-border-system-of-systems/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:75494e21-c92a-5818-9491-968ffb1ffaf2",
+      "name": "Haptic Mournings: Mourning the Never-Made",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Archives, circulation and publication"
+      ],
+      "publisher": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "url": "https://theresearchpapers.org/haptic_mournings.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:cb034f23-b386-5b5b-be30-7b2f7b34e76b",
+      "name": "Amorino Latente / Latent Cupid",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Archives, circulation and publication"
+      ],
+      "datePublished": "2024",
+      "publisher": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "funder": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "url": "https://theresearchpapers.org/amorino_latente.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:3a0f0fa8-8b82-5a0a-9261-eebf40f9cf0c",
+      "name": "Amorino Latente / Latent Cupid",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "url": "https://research.rietveldsandberg.nl/en/events/inaugural%2Blecture%2Bflavia%2Bdzodan%2Bamorino%2Blatente%2Blatent%2Bcupid/"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "urn:uuid:6802de2e-28f4-5c08-9697-a86d2282538e",
+      "name": "Lutto aptico",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "it",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Krisis Publishing"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "AI & Conflicts 02",
+        "isbn": "9788894740158"
+      },
+      "url": "https://ai-conflicts.com/post/lutto-aptico",
+      "translationOfWork": {
+        "@id": "urn:uuid:75494e21-c92a-5818-9491-968ffb1ffaf2"
+      }
+    },
+    {
+      "@type": "Chapter",
+      "@id": "urn:uuid:bcdb2327-c8a5-56bd-983f-d70266ccc746",
+      "name": "Algoritmi e colonialismo",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "it",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "datePublished": "2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Krisis Publishing"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "AI & Conflicts 02",
+        "isbn": "9788894740158"
+      },
+      "url": "https://ai-conflicts.com/post/algoritmi-e-colonialismo",
+      "translationOfWork": {
+        "@id": "urn:uuid:03816af2-b7ba-5f8f-a3be-972c6cc68056"
+      }
+    },
+    {
+      "@type": "Chapter",
+      "@id": "urn:uuid:8388a3c8-8b48-52e3-95ba-d5e6c93fd3b1",
+      "name": "Absence / Longing / Saturation",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "V2_ Publishing (Rotterdam)"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "The Illusion of Thinking",
+        "isbn": "978-90-834515-2-7"
+      },
+      "url": "https://v2.nl/wp-content/uploads/2026/02/02-260210-illusion-of-thinking-ebook-single-page.pdf#page=45"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "urn:uuid:9c341c26-2aa2-569d-8581-4d5eb83d6f75",
+      "name": "Latency + Affect + Infrastructure – A Sound Video Based Practice",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "V2_ Publishing (Rotterdam)"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "The Illusion of Thinking",
+        "isbn": "978-90-834515-2-7"
+      },
+      "url": "https://v2.nl/wp-content/uploads/2026/02/02-260210-illusion-of-thinking-ebook-single-page.pdf#page=47"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "urn:uuid:a16e86f5-04de-5f2a-81fb-84cbe40eb486",
+      "name": "Transatlantic Drift",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "V2_ Publishing (Rotterdam)"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "The Illusion of Thinking",
+        "isbn": "978-90-834515-2-7"
+      },
+      "url": "https://v2.nl/wp-content/uploads/2026/02/02-260210-illusion-of-thinking-ebook-single-page.pdf#page=51"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "urn:uuid:afe991d2-8c98-5a52-830a-9930cff3084c",
+      "name": "Affective Asymptote",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "V2_ Publishing (Rotterdam)"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "The Illusion of Thinking",
+        "isbn": "978-90-834515-2-7"
+      },
+      "url": "https://v2.nl/wp-content/uploads/2026/02/02-260210-illusion-of-thinking-ebook-single-page.pdf#page=57"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "urn:uuid:fdbe51db-2b12-5f67-9497-67f2a22e2dd8",
+      "name": "Affective Asymptote II—Littoral Longings",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Borders and colonial administration"
+      ],
+      "datePublished": "2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "V2_ Publishing (Rotterdam)"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "The Illusion of Thinking",
+        "isbn": "978-90-834515-2-7"
+      },
+      "url": "https://v2.nl/wp-content/uploads/2026/02/02-260210-illusion-of-thinking-ebook-single-page.pdf#page=61"
+    },
+    {
+      "@type": "Chapter",
+      "@id": "urn:uuid:b148f0d6-3ef3-56fa-84de-8374b95aba47",
+      "name": "Dirac Delta (δ)",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025",
+      "publisher": {
+        "@type": "Organization",
+        "name": "V2_ Publishing (Rotterdam)"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "The Illusion of Thinking",
+        "isbn": "978-90-834515-2-7"
+      },
+      "url": "https://v2.nl/wp-content/uploads/2026/02/02-260210-illusion-of-thinking-ebook-single-page.pdf#page=65"
+    },
+    {
+      "@type": "VisualArtwork",
+      "@id": "urn:uuid:336153bc-f81b-5b79-9cca-0a45ca2ce7ef",
+      "name": "Transatlantic Drift",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Borders and colonial administration"
+      ],
+      "url": "https://v2.nl/people/flavia-dzodan/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:01382ac3-49e7-56c1-b28d-2059273b77df",
+      "name": "dispatch 000 – and the sound of staying",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025-05-04",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-000-and-the-sound-of-staying/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:16371fc0-2bf8-5eea-b9d1-cd43de7b662d",
+      "name": "dispatch 001 – errant but felt",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025-05-04",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-001-errant-but-felt/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:1fbdd4d1-fcc0-580c-8646-7cc4b775aa97",
+      "name": "dispatch 002: Personal Computer 1",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025-05-13",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-002-personal-computer-1/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:881c7630-e816-5a0e-a6ab-bd63cfb2638b",
+      "name": "dispatch 003: latency-aware sonification",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025-05-21",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-003-latency-aware-sonification/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:250316d7-7a69-5e09-81cc-84ccda0f7090",
+      "name": "dispatch 004: affective logistics: on the algorithmic capture and routing of emotion",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025-06-10",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-004-affective-logistics-on-the/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:b4397cfd-3b97-56b6-8902-a8ece229c070",
+      "name": "dispatch 005 - latency-aware sonification: the cultural afterlives of shortwave",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025-07-14",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-005-latency-aware-sonification-the/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:eb2db044-1510-5e2d-be0e-6e25dfe2640c",
+      "name": "dispatch 006 - rationalized logistics and the NATO knowledge enterprise",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "datePublished": "2025-08-13",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-006-rationalized-logistics-and-the-nato/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:1dc75eee-5fc8-572b-8478-13be568db6d4",
+      "name": "dispatch 007 - AI-washing eugenics at ars electronica",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "datePublished": "2025-09-08",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-007-ai-washing-eugenics-at-ars/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:94029026-4bc4-51c1-a244-abc985fe5eb0",
+      "name": "dispatch 008 - absence/ longing/ saturation",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2025-11-06",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-008-absence-longing-saturation/"
+    },
+    {
+      "@type": "Article",
+      "@id": "urn:uuid:45e290a6-dccd-5079-a05c-46342e5c1fce",
+      "name": "Affective Logistics",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting"
+      ],
+      "datePublished": "2026",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Sonic Acts Press"
+      },
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Ecoes #8"
+      },
+      "url": "https://shop.sonicacts.com/product/ecoes-8-sonic-acts-press"
+    },
+    {
+      "@type": "Book",
+      "@id": "urn:uuid:8e444f72-381b-5993-afdd-ec4539461412",
+      "name": "Latent Mournings: Notes on Algorithmic Haunting",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Archives, circulation and publication"
+      ],
+      "datePublished": "2026",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Transversal Media"
+      },
+      "numberOfPages": 439,
+      "isbn": "978-90-836485-0-7",
+      "url": "https://san-serriffe.com/product/flavia-dzodan-latent-mournings-notes-on-algorithmic-haunting/"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:48df1616-8a7b-53d2-b64f-be2209baf269",
+      "name": "Affective Logistics",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Algorithms and classification"
+      ],
+      "url": "https://2026.sonicacts.com/biennial/biennial-2026/programme/symposium-block-1/"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:69ed8fa2-ebc3-5955-8d52-c6ea16bacbd1",
+      "name": "dispatch 009 - latent mournings: notes on algorithmic haunting available at san serriffe",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Archives, circulation and publication"
+      ],
+      "datePublished": "2026-05-18",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-009-latent-mournings-notes-on/"
+    },
+    {
+      "@type": "Collection",
+      "@id": "urn:uuid:453ee943-39ad-56bf-a2ac-ec7ab8ab1bcd",
+      "name": "Big Data, Community Surveillance, and Aggregated Emotions: Public Texts on the Coloniality of the Algorithm, 2016–2019",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "dateCreated": "2026-07-06",
+      "description": "Source-reported issue date or range: 2016-08-18/2019-04-18. DataCite publication year: 2016. Zenodo deposit date: 2026-07-06. DOI registration date: 2026-07-06.",
+      "temporalCoverage": "2016-08-18/2019-04-18",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21220760"
+      },
+      "url": "https://doi.org/10.5281/zenodo.21220760"
+    },
+    {
+      "@type": "Collection",
+      "@id": "urn:uuid:f33ab59e-e6e9-52e8-a6dc-426dbeb15393",
+      "name": "The Artifice of Intelligence / Beauty and the Machine",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Algorithms and classification"
+      ],
+      "dateCreated": "2026-07-08",
+      "description": "Source-reported issue date or range: 2018-05-21/2021-12-06. DataCite publication year: 2018. Zenodo deposit date: 2026-07-08. DOI registration date: 2026-07-08.",
+      "temporalCoverage": "2018-05-21/2021-12-06",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21266054"
+      },
+      "url": "https://doi.org/10.5281/zenodo.21266054"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:e65c6720-b572-5b8e-bc0f-2bd9cd4e7040",
+      "name": "My Feminism Will Be Intersectional or It Will Be Bullshit",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics",
+        "Archives, circulation and publication"
+      ],
+      "dateCreated": "2026-07-09",
+      "description": "Source-reported issue date or range: 2011-10-10. DataCite publication year: 2011. Zenodo deposit date: 2026-07-09. DOI registration date: 2026-07-09.",
+      "temporalCoverage": "2011-10-10",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21277861"
+      },
+      "url": "https://doi.org/10.5281/zenodo.21277861"
+    },
+    {
+      "@type": "Collection",
+      "@id": "urn:uuid:cf98d968-4832-53b5-997e-29e249ed7d0d",
+      "name": "European Racism, Border Violence, and Anti-Racist Counterpublics: Tiger Beatdown Essays, 2011–2012",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "dateCreated": "2026-07-09",
+      "description": "Source-reported issue date or range: 2011-10-07/2012-05-01. DataCite publication year: 2011. Zenodo deposit date: 2026-07-09. DOI registration date: 2026-07-09.",
+      "temporalCoverage": "2011-10-07/2012-05-01",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21279967"
+      },
+      "url": "https://doi.org/10.5281/zenodo.21279967"
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "urn:uuid:08b9f45a-42ad-5a5e-a8ba-d6f9e2bc033f",
+      "name": "Networks of Racist Hatred, the Hidden Side of the European Union",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "dateCreated": "2026-07-09",
+      "description": "Source-reported issue date or range: 2012-02-21. DataCite publication year: 2012. Zenodo deposit date: 2026-07-09. DOI registration date: 2026-07-09.",
+      "temporalCoverage": "2012-02-21",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21281387"
+      },
+      "url": "https://doi.org/10.5281/zenodo.21281387"
+    },
+    {
+      "@type": "Collection",
+      "@id": "urn:uuid:4e8bae8f-2143-5fb8-b33a-908f828f8728",
+      "name": "Dutch Liberalism, Gidsland, and the Racial Limits of Tolerance: Three Essays on Euthanasia, White Feminism, and Moral Self-Regard, 2016–2019",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "dateCreated": "2026-07-09",
+      "description": "Source-reported issue date or range: 2016-06-30/2019-02-17. DataCite publication year: 2016. Zenodo deposit date: 2026-07-09. DOI registration date: 2026-07-09.",
+      "temporalCoverage": "2016-06-30/2019-02-17",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.21282922"
+      },
+      "url": "https://doi.org/10.5281/zenodo.21282922"
+    },
+    {
+      "@type": "BlogPosting",
+      "@id": "urn:uuid:35b01f55-f996-57a4-a1cb-e3e768e1ffc2",
+      "name": "dispatch 010 - Latent Mournings — book presentation at San Serriffe, September 5 @ 6 PM",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Archives, circulation and publication"
+      ],
+      "datePublished": "2026-08-29",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "This Haunted Inbox Where I Archive"
+      },
+      "subjectOf": [
+        {
+          "@type": "CreativeWork",
+          "url": "https://doi.org/10.5281/zenodo.22978332"
+        }
+      ],
+      "url": "https://buttondown.com/dzodan/archive/dispatch-010-latent-mournings-book-presentation/"
+    },
+    {
+      "@type": "Collection",
+      "@id": "urn:uuid:b6cef16f-8f66-507a-ae65-e5a9b6c3dd98",
+      "name": "Early Networked Feminist and Anti-Racist Writings, 2010: Red Light Politics, Racialicious, and Digital Counterpublics",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration",
+        "Archives, circulation and publication"
+      ],
+      "dateCreated": "2026-09-26",
+      "description": "Source-reported issue date or range: 2010-06-27/2010-10-26. DataCite publication year: 2010. Zenodo deposit date: 2026-09-26. DOI registration date: 2026-09-26.",
+      "temporalCoverage": "2010-06-27/2010-10-26",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22977040"
+      },
+      "url": "https://doi.org/10.5281/zenodo.22977040"
+    },
+    {
+      "@type": "Collection",
+      "@id": "urn:uuid:47ba403a-b565-5fc7-876b-a73747e53553",
+      "name": "Gender, Food Sovereignty, and the Politics of Bodily Administration: Public Essays, 2013-2016",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "dateCreated": "2026-09-26",
+      "description": "Source-reported issue date or range: 2013-03-11/2016-09-19. DataCite publication year: 2013. Zenodo deposit date: 2026-09-26. DOI registration date: 2026-09-26.",
+      "temporalCoverage": "2013-03-11/2016-09-19",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22977195"
+      },
+      "url": "https://doi.org/10.5281/zenodo.22977195"
+    },
+    {
+      "@type": "Collection",
+      "@id": "urn:uuid:381c8ba9-a5ae-5fc1-891c-1efa2d96a2b8",
+      "name": "Imperial Finance, Rape Culture, and Corporate Feminism: Public Essays, 2011-2012",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Borders and colonial administration"
+      ],
+      "dateCreated": "2026-09-26",
+      "description": "Source-reported issue date or range: 2011-05-23/2012-04-02. DataCite publication year: 2011. Zenodo deposit date: 2026-09-26. DOI registration date: 2026-09-26.",
+      "temporalCoverage": "2011-05-23/2012-04-02",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22977348"
+      },
+      "url": "https://doi.org/10.5281/zenodo.22977348"
+    },
+    {
+      "@type": "Collection",
+      "@id": "urn:uuid:e6781b85-337f-5661-bf25-b6de72ea3420",
+      "name": "Alt-Feminism, White Supremacy, and the Capture of Women's Empowerment: Public Essays, 2017",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Feminism and networked counterpublics"
+      ],
+      "dateCreated": "2026-09-26",
+      "description": "Source-reported issue date or range: 2017-01-06/2017-03-07. DataCite publication year: 2017. Zenodo deposit date: 2026-09-26. DOI registration date: 2026-09-26.",
+      "temporalCoverage": "2017-01-06/2017-03-07",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22977432"
+      },
+      "url": "https://doi.org/10.5281/zenodo.22977432"
+    },
+    {
+      "@type": "Collection",
+      "@id": "urn:uuid:e4121679-6d11-58a3-8a2e-cb1ac8ed8905",
+      "name": "This Haunted Inbox Where I Archive: Dispatches 000–010, 2025–2026",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Archives, circulation and publication"
+      ],
+      "dateCreated": "2026-09-26",
+      "description": "Source-reported issue date or range: 2025-05-04/2026-08-29. DataCite publication year: 2025. Zenodo deposit date: 2026-09-26. DOI registration date: 2026-09-26.",
+      "temporalCoverage": "2025-05-04/2026-08-29",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Zenodo"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "propertyID": "DOI",
+        "value": "10.5281/zenodo.22978332"
+      },
+      "url": "https://doi.org/10.5281/zenodo.22978332"
+    },
+    {
+      "@type": "VisualArtwork",
+      "@id": "urn:uuid:6c3ecdc8-4ac5-53e1-a759-598a0e2ce20a",
+      "name": "The Conductive Desert: Absence / Longing / Saturation",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Borders and colonial administration"
+      ],
+      "url": "https://plaarts.app/en/exhibitions/tryday-flavia-dzodan-v2-lab-for-the-unstable-media-rotterdam"
+    },
+    {
+      "@type": "VisualArtwork",
+      "@id": "urn:uuid:268c8b14-1102-5141-8511-be03ae6d8f7e",
+      "name": "The Conductive Desert",
+      "author": {
+        "@id": "https://theresearchpapers.org/about.html#flavia-dzodan"
+      },
+      "inLanguage": "en",
+      "keywords": [
+        "Affect, latency and haunting",
+        "Borders and colonial administration"
+      ],
+      "url": "https://www.santamonica.cat/en/participa-i-experimenta/creacio-i-experimentacio/crear-situacions/situacio-11--brain-rot-militar"
+    }
+  ]
+}
